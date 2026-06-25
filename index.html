@@ -1,0 +1,1960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be Strong & Courageous — A Women's Bible Study on Joshua</title>
+<style>
+/* System fonts only - no external dependencies */
+
+:root {
+  --gold: #8B6200;
+  --gold-light: #FDF3C8;
+  --gold-hl: #FAE96A;
+  --purple: #3D1F5C;
+  --purple-light: #EDE4F5;
+  --purple-hl: #D4B8F0;
+  --blush: #E8546A;
+  --blush-light: #FDE8EC;
+  --blush-hl: #FAC5CE;
+  --teal: #1A6B6B;
+  --teal-light: #D6F0EE;
+  --teal-hl: #A8DDD9;
+  --cream: #FAF7F2;
+  --dark: #1C1C1C;
+  --mid: #444444;
+  --nav-bg: #1F3A2E;
+  --nav-text: #E8D9A0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #FAF7F2; }
+body { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; background: #FAF7F2 !important; color: #1C1C1C !important; line-height: 1.75; font-size: 16px; }
+
+/* ══ COVER ══ */
+.cover {
+  background: #3D1F5C !important;
+  background: linear-gradient(160deg, #3D1F5C 0%, #6B4F8A 50%, #8B5A9A 100%) !important;
+  background-color: #3D1F5C !important;
+  color: #FFFFFF !important;
+  text-align: center;
+  padding: 70px 32px 60px;
+  position: relative;
+  overflow: hidden;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+.cover::before { display: none; }
+.cover-eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: 3.5px; text-transform: uppercase;
+  color: rgba(232,217,160,0.8) !important; margin-bottom: 28px;
+}
+.cover h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 62px; font-weight: 900; line-height: 1.05;
+  color: #E8D9A0 !important; margin-bottom: 6px;
+}
+.cover h1 em { font-style: italic; color: #FFFFFF !important; }
+.cover-sub {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px; font-style: italic;
+  color: rgba(255,255,255,0.85) !important; margin: 16px 0 28px;
+}
+.cover-divider { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 0 auto 28px; max-width: 320px; }
+.cover-divider span { color: #E8D9A0 !important; font-size: 16px; }
+.cover-divider::before, .cover-divider::after { content: ''; flex: 1; height: 1px; background: rgba(232,217,160,0.4); }
+.cover-verse {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 17px; font-style: italic; line-height: 1.7;
+  color: rgba(255,255,255,0.92) !important;
+  max-width: 500px; margin: 0 auto 18px;
+}
+.cover-ref { font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #E8D9A0 !important; }
+.cover-tags { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 32px; }
+.cover-tag {
+  border: 1px solid rgba(232,217,160,0.5);
+  border-radius: 30px; padding: 7px 18px;
+  font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+  color: #E8D9A0 !important; background: rgba(232,217,160,0.08);
+}
+
+/* ══ STICKY NAV ══ */
+.sticky-nav {
+  position: sticky; top: 0; z-index: 100;
+  background: #2D1B4E;
+  display: flex; overflow-x: auto; gap: 0;
+  border-bottom: 2px solid #B8860B;
+  scrollbar-width: none;
+}
+.sticky-nav::-webkit-scrollbar { display: none; }
+.nav-item {
+  flex-shrink: 0; padding: 13px 20px;
+  font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+  color: rgba(232,217,160,0.65) !important;
+  cursor: pointer; border-bottom: 3px solid transparent;
+  text-decoration: none; white-space: nowrap;
+  transition: all 0.2s;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+.nav-item:hover, .nav-item.active { color: #E8D9A0 !important; border-bottom-color: #B8860B; }
+
+/* ══ WRAPPER ══ */
+.wrapper { max-width: 820px; margin: 0 auto; padding: 0 20px 80px; background: #FAF7F2; }
+
+/* ══ SECTION ANCHORS ══ */
+.section-anchor { padding-top: 60px; margin-top: -20px; }
+
+/* ══ SECTION HEADER ══ */
+.section-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--teal) !important; margin-bottom: 10px; margin-top: 50px;
+}
+.section-eyebrow .icon { font-size: 16px; }
+h2.section-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 38px; font-weight: 900; line-height: 1.15;
+  color: var(--teal) !important; margin-bottom: 18px;
+}
+h2.section-title em { font-style: italic; color: var(--gold) !important; }
+.section-lead {
+  font-size: 17px; line-height: 1.85; color: #333333 !important;
+  font-family: Georgia, 'Times New Roman', serif; font-style: italic;
+  margin-bottom: 30px;
+}
+.gold-rule { height: 3px; background: linear-gradient(90deg, var(--gold), transparent); border-radius: 3px; margin: 48px 0; }
+
+/* ══ WEEK BLOCK ══ */
+.week-block {
+  background: #FFFFFF; border-radius: 20px;
+  padding: 36px 36px 32px;
+  margin-bottom: 40px;
+  border: 1px solid #EAE0D5;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  position: relative; overflow: hidden;
+}
+.week-block::before {
+  content: ''; position: absolute; top: 0; left: 0;
+  width: 5px; height: 100%;
+  background: linear-gradient(180deg, var(--gold), var(--teal));
+  border-radius: 20px 0 0 20px;
+}
+.week-badge {
+  display: inline-block;
+  background: var(--gold); color: #FFFFFF !important;
+  font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  padding: 5px 14px; border-radius: 20px; margin-bottom: 10px;
+}
+.week-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 28px; font-weight: 900; line-height: 1.2;
+  color: var(--teal) !important; margin-bottom: 4px;
+}
+.week-title em { color: var(--gold) !important; font-style: normal; }
+.week-chapters {
+  font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  color: #888888 !important; margin-bottom: 16px;
+}
+.week-theme {
+  font-family: Georgia, 'Times New Roman', serif; font-style: italic;
+  font-size: 17px; color: #555555 !important;
+  border-bottom: 1px dashed #DDD; padding-bottom: 18px; margin-bottom: 20px;
+}
+.week-body { font-size: 15.5px; line-height: 1.85; color: #2A2A2A !important; margin-bottom: 14px; }
+
+/* ══ SCRIPTURE BLOCK ══ */
+.scripture-block {
+  background: var(--teal-light);
+  border-radius: 14px; padding: 24px 28px;
+  margin: 24px 0;
+  border-left: 4px solid var(--teal);
+  position: relative;
+}
+.scripture-ref {
+  font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--teal) !important; margin-bottom: 12px;
+  display: flex; align-items: center; gap: 10px;
+}
+.scripture-ref::after { content: ''; flex: 1; height: 1px; background: rgba(26,107,107,0.2); }
+.scripture-text {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px; line-height: 1.8; color: #1C1C1C !important;
+}
+
+/* ══ MARKUP STYLES ══ */
+/* Gold highlight = God's command / promise */
+.hl-gold { background: var(--gold-hl); padding: 1px 2px; border-radius: 2px; color: #1C1C1C !important; }
+/* Purple highlight = courage / calling */
+.hl-purple { background: var(--purple-hl); padding: 1px 2px; border-radius: 2px; color: #1C1C1C !important; }
+/* Blush highlight = fear / doubt / flesh */
+.hl-blush { background: var(--blush-hl); padding: 1px 2px; border-radius: 2px; color: #1C1C1C !important; }
+/* Teal highlight = action / obedience */
+.hl-teal { background: var(--teal-hl); padding: 1px 2px; border-radius: 2px; color: #1C1C1C !important; }
+
+/* Underlines */
+.ul-gold { border-bottom: 2.5px solid var(--gold); padding-bottom: 1px; color: #1C1C1C !important; }
+.ul-purple { border-bottom: 2.5px solid var(--purple); padding-bottom: 1px; color: #1C1C1C !important; }
+.ul-blush { border-bottom: 2.5px solid var(--blush); padding-bottom: 1px; color: #1C1C1C !important; }
+.ul-teal { border-bottom: 2.5px solid var(--teal); padding-bottom: 1px; color: #1C1C1C !important; }
+
+/* Box around key term */
+.box-gold { border: 2px solid var(--gold); border-radius: 4px; padding: 1px 5px; color: #1C1C1C !important; }
+.box-blush { border: 2px solid var(--blush); border-radius: 4px; padding: 1px 5px; color: #1C1C1C !important; }
+.box-teal { border: 2px solid var(--teal); border-radius: 4px; padding: 1px 5px; color: #1C1C1C !important; }
+
+/* Bold in scripture */
+.scripture-text strong { font-weight: 900; color: #1C1C1C !important; }
+.scripture-text em { font-style: italic; color: #333333 !important; }
+
+/* ══ LEGEND ══ */
+.legend {
+  background: #FFF8EE; border: 1px solid #E8D9A0;
+  border-radius: 10px; padding: 14px 18px; margin: 16px 0;
+  font-size: 12px; color: #444444 !important;
+  display: flex; flex-wrap: wrap; gap: 14px; align-items: center;
+}
+.legend-title { font-weight: 700; letter-spacing: 1px; text-transform: uppercase; font-size: 11px; color: #555555 !important; width: 100%; margin-bottom: 2px; }
+.legend-item { display: flex; align-items: center; gap: 6px; font-weight: 700; color: #444 !important; }
+.legend-swatch { width: 24px; height: 12px; border-radius: 3px; display: inline-block; }
+.legend-swatch.gold { background: var(--gold-hl); border: 1px solid var(--gold); }
+.legend-swatch.purple { background: var(--purple-hl); border: 1px solid var(--purple); }
+.legend-swatch.blush { background: var(--blush-hl); border: 1px solid var(--blush); }
+.legend-swatch.teal { background: var(--teal-hl); border: 1px solid var(--teal); }
+
+/* ══ SUB HEADING ══ */
+.sub-head {
+  font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+  color: #8B6200 !important; margin: 26px 0 10px;
+  display: flex; align-items: center; gap: 8px;
+}
+.sub-head::after { content: ''; flex: 1; height: 1px; background: var(--gold-light); }
+
+/* ══ COMMENTARY CARD ══ */
+.commentary-card {
+  border-radius: 14px; padding: 22px 24px; margin: 16px 0;
+  border-top: 3px solid;
+}
+.commentary-card.gold-card { background: var(--gold-light); border-color: var(--gold); }
+.commentary-card.blush-card { background: var(--blush-light); border-color: var(--blush); }
+.commentary-card.purple-card { background: var(--purple-light); border-color: var(--purple); }
+.commentary-card.teal-card { background: var(--teal-light); border-color: var(--teal); }
+.card-icon { font-size: 26px; margin-bottom: 8px; }
+.card-title {
+  font-family: Georgia, 'Times New Roman', serif; font-size: 18px; font-weight: 700;
+  margin-bottom: 8px;
+}
+.gold-card .card-title { color: #8B6200 !important; }
+.blush-card .card-title { color: var(--blush) !important; }
+.purple-card .card-title { color: var(--purple) !important; }
+.teal-card .card-title { color: var(--teal) !important; }
+.card-body { font-size: 15px; line-height: 1.8; color: #2A2A2A !important; }
+.card-ref { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #555555 !important; margin-top: 10px; }
+
+/* ══ LIFE APP BOX ══ */
+.life-app {
+  background: var(--gold-light); border-left: 5px solid var(--gold);
+  border-radius: 0 12px 12px 0; padding: 22px 26px; margin: 18px 0;
+}
+.life-app-title { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8B6200 !important; margin-bottom: 10px; }
+.life-app ul { list-style: none; padding: 0; }
+.life-app ul li { font-size: 15px; line-height: 1.8; color: #2A2A2A !important; padding: 4px 0 4px 20px; position: relative; }
+.life-app ul li::before { content: '✦'; color: var(--gold) !important; position: absolute; left: 0; font-size: 10px; top: 8px; }
+
+/* ══ REFLECTION BOX ══ */
+.reflection {
+  background: var(--blush-light); border-radius: 14px;
+  padding: 22px 26px; margin: 18px 0;
+  border: 1px solid var(--blush-hl);
+}
+.reflection-title { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--blush) !important; margin-bottom: 10px; }
+.reflection ol { padding-left: 20px; }
+.reflection ol li { font-size: 15px; line-height: 1.8; color: #2A2A2A !important; margin-bottom: 8px; }
+
+/* ══ PRAYER BOX ══ */
+.prayer-box {
+  background: linear-gradient(135deg, #2D1B4E, #3D1F5C);
+  border-radius: 14px; padding: 24px 28px; margin: 18px 0;
+}
+.prayer-title { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #E8D9A0 !important; margin-bottom: 12px; }
+.prayer-box p {
+  font-family: Georgia, 'Times New Roman', serif; font-style: italic;
+  font-size: 15px; line-height: 1.9; color: #FFFFFF !important;
+}
+
+/* ══ OVERVIEW CARDS ══ */
+.overview-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin: 24px 0; }
+.overview-card {
+  background: #FFFFFF; border-radius: 14px; padding: 22px 20px;
+  border: 1px solid #E8DDD0; box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.overview-card .num { font-family: Georgia, 'Times New Roman', serif; font-size: 40px; font-weight: 900; color: var(--gold) !important; line-height: 1; margin-bottom: 4px; }
+.overview-card h4 { font-size: 14px; font-weight: 700; color: var(--teal) !important; margin-bottom: 6px; }
+.overview-card p { font-size: 13px; color: #777777 !important; line-height: 1.6; }
+
+/* ══ WOMAN GRID ══ */
+.woman-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+.woman-card { background: #FFFFFF; border: 1.5px solid #E8DDD0; border-radius: 12px; padding: 18px; text-align: center; }
+.woman-card .emoji { font-size: 26px; margin-bottom: 8px; }
+.woman-card h5 { font-family: Georgia, 'Times New Roman', serif; font-size: 14px; font-weight: 700; color: var(--teal) !important; margin-bottom: 5px; }
+.woman-card p { font-size: 12px; color: #888888 !important; line-height: 1.5; }
+
+/* ══ MOVEMENT BLOCKS ══ */
+.movement { background: #FFFFFF; border-radius: 12px; padding: 20px 22px; margin: 12px 0; border-left: 4px solid var(--gold); }
+.movement-label { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8B6200 !important; margin-bottom: 6px; }
+.movement h4 { font-family: Georgia, 'Times New Roman', serif; font-size: 17px; color: var(--teal) !important; margin-bottom: 6px; }
+.movement p { font-size: 14px; color: #555555 !important; line-height: 1.7; }
+.movement em { font-style: italic; color: #777777 !important; }
+
+/* ══ THEME SUMMARY ══ */
+.theme-card { background: #FFFFFF; border-radius: 14px; padding: 20px 24px; margin: 14px 0; border-left: 5px solid var(--teal); box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.theme-card strong { display: block; font-size: 15px; color: var(--teal) !important; margin-bottom: 5px; }
+.theme-card p { font-size: 14px; color: #444444 !important; line-height: 1.7; }
+
+/* ══ MOBILE ══ */
+@media (max-width: 600px) {
+  .cover h1 { font-size: 40px; }
+  h2.section-title { font-size: 28px; }
+  .week-block { padding: 24px 20px; }
+  .scripture-text { font-size: 16px; }
+  .wrapper { padding: 0 14px 60px; }
+}
+
+@media print {
+  .sticky-nav { display: none; }
+  .week-block, .scripture-block, .prayer-box { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+}
+@media (prefers-color-scheme: dark) {
+  html, body { background: #FAF7F2 !important; color: #1C1C1C !important; }
+  .cover { background: #3D1F5C !important; background-color: #3D1F5C !important; color: #FFFFFF !important; }
+  .cover * { color: #FFFFFF !important; }
+  .cover-eyebrow, .cover-ref, .cover-tag { color: #E8D9A0 !important; }
+  .cover h1 { color: #E8D9A0 !important; }
+  .wrapper { background: #FAF7F2 !important; }
+  .week-block { background: #FFFFFF !important; }
+  .overview-card, .woman-card, .theme-card { background: #FFFFFF !important; }
+  p, li, span { color: #1C1C1C !important; }
+}
+
+
+/* ══ ENHANCED WORD STUDY ══ */
+.word-study-block {
+  background: linear-gradient(135deg, #1A1A2E 0%, #16213E 100%);
+  border-radius: 16px; padding: 28px 30px; margin: 24px 0;
+  position: relative; overflow: hidden;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+.word-study-badge {
+  background: linear-gradient(135deg, #C9963A, #E8B84B);
+  background-color: #C9963A; color: #FFFFFF !important;
+  font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  padding: 5px 14px; border-radius: 20px; display: inline-block; margin-bottom: 14px;
+  -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important;
+}
+.word-study-title {
+  font-family: Georgia, serif; font-size: 19px; font-weight: 700;
+  color: #E8B84B !important; margin-bottom: 20px;
+}
+.word-entry {
+  background: #FFFFFF; border-radius: 12px;
+  padding: 18px 20px; margin-bottom: 16px; border-left: 4px solid #8B6200;
+  -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important;
+}
+.word-entry:last-of-type { margin-bottom: 0; }
+.word-header { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.word-original {
+  font-family: Georgia, serif; font-size: 30px; font-weight: 700;
+  color: #2A1800 !important; letter-spacing: 3px;
+}
+.word-meta { text-align: right; }
+.strongs-number {
+  display: inline-block; background: rgba(201,150,58,0.25);
+  color: #FFD770 !important; font-size: 11px; font-weight: 700;
+  letter-spacing: 1px; padding: 3px 10px; border-radius: 10px;
+  border: 1px solid rgba(201,150,58,0.6); margin-bottom: 4px;
+}
+.word-language-badge {
+  display: block; font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+  text-transform: uppercase; color: #C9963A !important; text-align: right;
+}
+.word-transliteration {
+  font-size: 15px; font-style: italic; color: #8B5E00 !important;
+  font-weight: 700; margin-bottom: 4px; letter-spacing: 1px;
+}
+.word-pronunciation {
+  font-size: 12px; color: #555555 !important; margin-bottom: 10px; font-weight: 500;
+}
+.word-definition {
+  font-size: 14px; color: #1C1C1C !important; line-height: 1.75; margin-bottom: 8px; font-weight: 400;
+}
+.word-definition strong { color: #8B5E00 !important; font-weight: 700; }
+.word-root {
+  background: #FDF3DC; border-radius: 6px;
+  padding: 8px 12px; margin: 8px 0;
+  font-size: 13px; color: #1C1C1C !important; line-height: 1.6; font-weight: 400;
+  -webkit-print-color-adjust: exact !important;
+}
+.word-root strong { color: #8B5E00 !important; font-weight: 700; }
+.cross-refs {
+  margin: 10px 0; padding: 12px 14px;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  background: #1A1A2E;
+  border-radius: 8px;
+  -webkit-print-color-adjust: exact !important;
+}
+.cross-refs-title {
+  font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  color: #C9963A !important; margin-bottom: 8px; font-weight: 800;
+}
+.cross-ref-item {
+  font-size: 13px; color: #FFFFFF !important;
+  line-height: 1.7; padding: 4px 0;
+}
+.cross-ref-item em { color: #E8C96A !important; font-style: normal; font-weight: 700; }
+.word-insight {
+  font-size: 14px; font-style: italic;
+  color: #2A2A2A !important; line-height: 1.8;
+  margin-top: 10px; padding-top: 10px;
+  border-top: 1px solid #D4B896;
+  font-weight: 500;
+}
+.word-application {
+  background: rgba(201,150,58,0.12); border-radius: 10px;
+  padding: 14px 16px; margin-top: 18px;
+  font-size: 13px; color: #1C1C1C !important; font-style: italic; line-height: 1.8;
+  border: 1px solid rgba(139,98,0,0.3);
+}
+.word-application strong { color: #8B6200 !important; font-style: normal; }
+.blb-note {
+  font-size: 11px; color: #C9963A !important;
+  margin-top: 14px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06);
+  font-style: italic;
+}
+
+.word-study-block {
+  background: linear-gradient(135deg, #1A1A2E 0%, #16213E 100%);
+  border-radius: 16px;
+  padding: 28px 30px;
+  margin: 24px 0;
+  position: relative;
+  overflow: hidden;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+.word-study-block::before {
+  content: '𐤀';
+  position: absolute;
+  top: -10px; right: 20px;
+  font-size: 120px;
+  color: rgba(201,150,58,0.08);
+  line-height: 1;
+}
+.word-study-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.word-study-badge {
+  background: linear-gradient(135deg, #C9963A, #E8B84B);
+  background-color: #C9963A;
+  color: #FFFFFF !important;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 20px;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+.word-study-title {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #C9963A !important;
+  margin-bottom: 18px;
+}
+.word-entry {
+  background: rgba(255,255,255,0.06);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  border-left: 3px solid #C9963A;
+}
+.word-entry:last-child { margin-bottom: 0; }
+.word-original {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #E8D9A0 !important;
+  margin-bottom: 2px;
+  letter-spacing: 2px;
+}
+.word-transliteration {
+  font-size: 13px;
+  font-style: italic;
+  color: #C9963A !important;
+  font-weight: 700;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+.word-language {
+  display: inline-block;
+  background: rgba(201,150,58,0.2);
+  color: #E8D9A0 !important;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+.word-definition {
+  font-size: 14px;
+  color: #FFFFFF !important;
+  line-height: 1.7;
+  margin-bottom: 6px;
+}
+.word-insight {
+  font-size: 13px;
+  font-style: italic;
+  color: rgba(232,217,160,0.85) !important;
+  line-height: 1.7;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 8px;
+  margin-top: 8px;
+}
+.word-application {
+  background: rgba(201,150,58,0.15);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 14px;
+  font-size: 13px;
+  color: #E8D9A0 !important;
+  font-style: italic;
+  line-height: 1.7;
+}
+.word-application strong { color: #8B6200 !important; font-style: normal; }
+</style>
+</head>
+<body>
+
+<!-- ══════════ COVER ══════════ -->
+<div style="
+  background: #FAFAF8;
+  padding: 0;
+  margin: 0;
+">
+  <!-- COVER CARD — matches June 10 version exactly -->
+  <div style="
+    background: radial-gradient(ellipse at 50% 30%, #6B3FA0 0%, #4A1A7A 40%, #2D0F5C 100%);
+    background-color: #3D1060;
+    margin: 0 auto;
+    padding: 48px 32px 44px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  ">
+    <!-- Gold pill button -->
+    <div style="
+      display: inline-block;
+      background: linear-gradient(135deg, #C9963A, #E8B84B);
+      background-color: #C9963A;
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 20px;
+      margin-bottom: 28px;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    ">✦ WOMEN'S BIBLE STUDY ✦</div>
+
+    <!-- Title -->
+    <div style="font-family: Georgia, serif; font-size: 42px; font-weight: 900; color: #FFFFFF; line-height: 1.1; margin-bottom: 4px;">Be Strong &amp;</div>
+    <div style="font-family: Georgia, serif; font-size: 46px; font-weight: 900; color: #C9963A; line-height: 1.1; margin-bottom: 18px;">Courageous</div>
+
+    <!-- Subtitle -->
+    <div style="font-family: Georgia, serif; font-size: 16px; font-style: italic; color: rgba(255,255,255,0.9); margin-bottom: 22px;">A Women's Journey Through the Book of Joshua</div>
+
+    <!-- Gold divider -->
+    <div style="width: 60px; height: 2px; background: #C9963A; margin: 0 auto 22px;"></div>
+
+    <!-- Verse -->
+    <div style="font-family: Georgia, serif; font-size: 13px; font-style: italic; color: rgba(255,255,255,0.85); line-height: 1.7; max-width: 380px; margin: 0 auto 16px;">
+      "Have I not commanded you? <span style="color:#E8C96A; font-weight:700;">Be strong and courageous.</span> Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go."
+    </div>
+
+    <!-- Ref -->
+    <div style="font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #C9963A; margin-bottom: 28px;">— Joshua 1:9</div>
+
+    <!-- Bottom text -->
+    <div style="font-size: 10px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(255,255,255,0.6);">FOR EVERY SEASON · EVERY STAGE · EVERY WOMAN</div>
+  </div>
+</div>
+
+<!-- ══════════ NAV ══════════ -->
+<nav class="sticky-nav">
+  <span class="nav-item active" onclick="goTo('overview')">✦ Overview</span>
+  <span class="nav-item" onclick="goTo('week1')">📖 Week 1</span>
+  <span class="nav-item" onclick="goTo('week2')">🪟 Week 2</span>
+  <span class="nav-item" onclick="goTo('week3')">🌊 Week 3</span>
+  <span class="nav-item" onclick="goTo('week4')">🏰 Week 4</span>
+  <span class="nav-item" onclick="goTo('week5')">⚠️ Week 5</span>
+  <span class="nav-item" onclick="goTo('week6')">☀️ Week 6</span>
+  <span class="nav-item" onclick="goTo('week7')">⛰️ Week 7</span>
+  <span class="nav-item" onclick="goTo('week8')">🤝 Week 8</span>
+  <span class="nav-item" onclick="goTo('themes')">🔑 Themes</span>
+</nav>
+
+<div class="wrapper">
+
+<!-- ══════════ WHO THIS IS FOR ══════════ -->
+<div id="overview" class="section-anchor">
+  <div class="section-eyebrow"><span class="icon">🌸</span> Welcome</div>
+  <h2 class="section-title">This Study Is <em>For You</em></h2>
+  <p class="section-lead">Whether you're navigating the wild chaos of homeschooling, the quiet ache of an empty nest, a demanding 9-to-5, or the unpredictable waves of perimenopause — this study was written with your name on it.</p>
+  <div class="woman-grid">
+    <div class="woman-card"><div class="emoji">🏡</div><h5>The Homeschool Mom</h5><p>Pouring out daily, wondering if it's enough</p></div>
+    <div class="woman-card"><div class="emoji">🪺</div><h5>The Empty Nester</h5><p>Rediscovering who she is now that the nest is quiet</p></div>
+    <div class="woman-card"><div class="emoji">💼</div><h5>The 9-to-5 Woman</h5><p>Balancing ambition, faith, and never enough hours</p></div>
+    <div class="woman-card"><div class="emoji">🌸</div><h5>The Woman in Transition</h5><p>Body and soul in flux — and still called</p></div>
+    <div class="woman-card"><div class="emoji">🤲</div><h5>The Doubter</h5><p>Honest questions, longing for something solid</p></div>
+    <div class="woman-card"><div class="emoji">🚶‍♀️</div><h5>At a Crossroads</h5><p>About to take her next brave step</p></div>
+  </div>
+  <div class="commentary-card teal-card">
+    <div class="card-body">You don't have to have it all figured out to begin. <strong>Joshua didn't either.</strong> He was standing at the edge of the Jordan River — the Promised Land in view, the past behind him, and God's voice saying <em>"go."</em> That's exactly where you are. Let's go together.</div>
+  </div>
+
+  <div class="gold-rule"></div>
+
+  <div class="section-eyebrow"><span class="icon">📖</span> Overview</div>
+  <h2 class="section-title">The Book of Joshua: <em>A Bird's Eye View</em></h2>
+  <p class="section-lead">Joshua is a book about transition, trust, and taking territory. After 40 years in the wilderness, God's people finally cross into the land He promised.</p>
+
+  <div class="overview-grid">
+    <div class="overview-card"><div class="num">24</div><h4>Chapters</h4><p>Covering Israel's entry into Canaan, conquest, and division of the land</p></div>
+    <div class="overview-card"><div class="num">3</div><h4>Major Movements</h4><p>Entering · Conquering · Inheriting the Land</p></div>
+    <div class="overview-card"><div class="num">8</div><h4>Weekly Sessions</h4><p>Each week ties Scripture to your real, everyday life</p></div>
+  </div>
+
+  <div class="movement"><div class="movement-label">📖 Chapters 1–5</div><h4>Entering the Land</h4><p>Commissioning, crossing the Jordan, and preparing the heart. <em>This is where God says "Go" before you feel ready.</em></p></div>
+  <div class="movement"><div class="movement-label">⚔️ Chapters 6–12</div><h4>Conquering the Land</h4><p>Battle, obedience, failure, and restoration. <em>The fight is real — but so is the victory.</em></p></div>
+  <div class="movement"><div class="movement-label">🏠 Chapters 13–24</div><h4>Inheriting the Land</h4><p>Division, legacy, covenant renewal. <em>What does it mean to finally live in what God promised?</em></p></div>
+
+  <div class="legend">
+    <div class="legend-title">🎨 Color Code Key — Used Throughout This Study</div>
+    <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God's command / promise</div>
+    <div class="legend-item"><span class="legend-swatch teal"></span> Teal = Obedience / action / step of faith</div>
+    <div class="legend-item"><span class="legend-swatch purple"></span> Purple = Courage / calling / identity</div>
+    <div class="legend-item"><span class="legend-swatch blush"></span> Blush = Fear / doubt / the flesh</div>
+  </div>
+</div>
+
+<div class="gold-rule"></div>
+
+<!-- ══════════ WEEK 1 ══════════ -->
+<div id="week1" class="section-anchor">
+<div class="week-block">
+  <span class="week-badge">Week 1</span>
+  <div class="week-title">Your Name Is Being <em>Called</em></div>
+  <div class="week-chapters">Joshua 1:1–18</div>
+  <div class="week-theme">"The season has shifted. God is calling you forward — ready or not."</div>
+
+  <p class="week-body">The book opens with a death and a calling in the same breath. Moses is gone. Joshua is up. God doesn't pause to let Joshua process his grief — He says: <em>I need you to lead now.</em> And then He says something remarkable. He doesn't give Joshua a battle plan. <strong>He gives him a promise.</strong> Three times in this chapter God repeats "be strong and courageous." That's not motivational fluff — that's a command to someone who was likely terrified.</p>
+
+
+    <div class="word-entry">
+      <div class="word-original">חָזַק</div>
+      <div class="word-transliteration">Chazaq</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Be strong"</strong> — This word means to fasten, to bind, to make firm. It carries the idea of gripping tightly, like a hand that will not let go. It is used of a warrior who seizes territory and holds it.</div>
+      <div class="word-insight">💡 God didn't say "feel strong." He said <em>be</em> strong — chazaq — grip what I've given you and don't release it. This is an act of the will, not a feeling.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">אָמֵץ</div>
+      <div class="word-transliteration">Amats</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Be courageous"</strong> — This word means to be alert, to be determined, to establish yourself. It conveys the image of a soldier who plants her feet and refuses to be moved.</div>
+      <div class="word-insight">💡 Courage in Hebrew is not the absence of fear — it is the decision to plant your feet anyway. God commanded this posture 3 times in Joshua 1.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">עָרַץ</div>
+      <div class="word-transliteration">Arats</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Do not be afraid"</strong> — This word specifically means to tremble or to be in terror. God is addressing a very specific, visceral, physical fear — the kind that makes your hands shake.</div>
+      <div class="word-insight">💡 God saw Joshua trembling. He didn't dismiss it. He commanded him through it. He sees you trembling too — and He says the same thing.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>For You:</strong> The same three words God spoke to Joshua He speaks to you today. Chazaq — grip your calling. Amats — plant your feet. Don't arats — don't let terror win. This is your command, not your suggestion.
+    </div>
+  </div>
+
+  <div class="word-study-block">
+    <div class="word-study-badge">📖 Hebrew & Greek Word Study — Week 1</div>
+    <div class="word-study-title">The Language of Courage — Joshua 1:6–9</div>
+
+    <div class="word-entry">
+      <div class="word-header">
+        <div>
+          <div class="word-original">חָזַק</div>
+          <div class="word-transliteration">Chazaq</div>
+          <div class="word-pronunciation">khaw-ZAK</div>
+        </div>
+        <div class="word-meta">
+          <span class="strongs-number">Strong's H2388</span>
+          <span class="word-language-badge">Hebrew · Verb</span>
+        </div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To be strong, to fasten upon, to seize, to bind, to harden, to prevail. The root image is of a warrior gripping a weapon so tightly it cannot be taken from her hand.</div>
+      <div class="word-root"><strong>Root family:</strong> Same root as חֹזֶק (chozeq, H2392) — "strength, force" and חִזְקִיָּה (Hezekiah) — "God is my strength." When you hear "be strong," you are hearing the DNA of a king's name.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References — Same Word (H2388)</div>
+        <div class="cross-ref-item"><em>Deuteronomy 31:6</em> — "Be strong and courageous. Do not be afraid..." Moses to all Israel</div>
+        <div class="cross-ref-item"><em>1 Chronicles 28:20</em> — David to Solomon: "Be strong and courageous and do the work."</div>
+        <div class="cross-ref-item"><em>Isaiah 41:10</em> — "I will strengthen (chazaq) you and help you."</div>
+        <div class="cross-ref-item"><em>Haggai 2:4</em> — God says chazaq three times to Zerubbabel, Joshua, and all the people — same pattern as Joshua 1.</div>
+      </div>
+      <div class="word-insight">💡 God repeated chazaq THREE times in Joshua 1 (v.6, 7, 9). In Hebrew literature, repetition indicates intensity and urgency — not redundancy. He knew Joshua needed to hear it more than once. So do you.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-header">
+        <div>
+          <div class="word-original">אָמֵץ</div>
+          <div class="word-transliteration">Amats</div>
+          <div class="word-pronunciation">aw-MATS</div>
+        </div>
+        <div class="word-meta">
+          <span class="strongs-number">Strong's H553</span>
+          <span class="word-language-badge">Hebrew · Verb</span>
+        </div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To be alert, to establish oneself, to be determined, to show oneself courageous. Unlike chazaq (gripping), amats is about posture — planting yourself firmly and refusing to be moved.</div>
+      <div class="word-root"><strong>Root family:</strong> Related to אֹמֶץ (omets, H557) — "strength of mind, courage." This is specifically mental and volitional courage — the courage of decision, not just physical strength.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References — Same Word (H553)</div>
+        <div class="cross-ref-item"><em>Amos 2:14</em> — "The strong (amats) will not save himself" — even human courage has limits without God.</div>
+        <div class="cross-ref-item"><em>Psalm 27:14</em> — "Wait for the Lord; be strong (chazaq) and let your heart take courage (amats)."</div>
+        <div class="cross-ref-item"><em>2 Samuel 10:12</em> — "Be strong (chazaq), and let us show ourselves courageous (amats) for our people."</div>
+      </div>
+      <div class="word-insight">💡 Chazaq + Amats always appear together in courage commands throughout Scripture — body and mind, grip and posture. God is commanding both your hands AND your heart to be courageous.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-header">
+        <div>
+          <div class="word-original">יָרֵא</div>
+          <div class="word-transliteration">Yare</div>
+          <div class="word-pronunciation">yaw-RAY</div>
+        </div>
+        <div class="word-meta">
+          <span class="strongs-number">Strong's H3372</span>
+          <span class="word-language-badge">Hebrew · Verb</span>
+        </div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To fear, to be afraid, to reverence, to stand in awe. Fascinatingly, this same word is used both for sinful fear (being terrified of enemies) AND holy fear (reverence of God). The difference is the object — what or Who you are fearing.</div>
+      <div class="word-root"><strong>Root family:</strong> יִרְאָה (yirah, H3374) — "fear, reverence." The "fear of the Lord" throughout Proverbs uses this same root. When you fear God rightly, you stop fearing everything else wrongly.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References — Same Word (H3372)</div>
+        <div class="cross-ref-item"><em>Proverbs 9:10</em> — "The fear (yirah) of the Lord is the beginning of wisdom."</div>
+        <div class="cross-ref-item"><em>Isaiah 41:10</em> — "Do not fear (yare), for I am with you."</div>
+        <div class="cross-ref-item"><em>Psalm 34:4</em> — "I sought the Lord and He answered me; He delivered me from all my fears (yirah)."</div>
+      </div>
+      <div class="word-insight">💡 The cure for yare (sinful fear of circumstances) is more yare (holy fear of God). When God fills your vision, your circumstances shrink. The antidote to fear is not more courage — it is a bigger God.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>BLB Study Action:</strong> Look up H2388 (chazaq) in Blue Letter Bible. Click "Concordance" to see all 290 times this word appears. Notice how many times God commands it — and to whom. Then look up the Interlinear for Joshua 1:9 and read it word by word in Hebrew. You will never read this verse the same way again.
+    </div>
+    <div class="blb-note">📱 Blue Letter Bible: Search Joshua 1:9 → tap any word → Strong's → Concordance & Lexicon</div>
+  </div>
+
+  <div class="sub-head">Key Scripture</div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 1:2–3, 5–6, 9</div>
+    <div class="scripture-text">
+      "<span class="hl-gold">Moses my servant is dead. Now then, you and all these people, get ready to cross the Jordan River into the land I am about to give to them.</span> <span class="ul-teal">I will give you every place where you set your foot</span>, as I promised Moses."
+      <br><br>
+      "<span class="hl-gold">No one will be able to stand against you all the days of your life. As I was with Moses, so I will be with you; I will never leave you nor forsake you.</span> <span class="ul-purple">Be strong and courageous</span>, because you will lead these people to inherit the land I swore to their ancestors to give them."
+      <br><br>
+      "<span class="hl-gold">Have I not commanded you?</span> <span class="ul-purple">Be strong and courageous.</span> <span class="box-blush">Do not be afraid; do not be discouraged</span>, for <span class="hl-gold">the Lord your God will be with you wherever you go.</span>"
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.9 Key</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God's direct promise</div>
+      <div class="legend-item"><span class="legend-swatch purple"></span> Purple = the courage command</div>
+      <div class="legend-item"><span class="legend-swatch blush"></span> Blush box = what God forbids: fear &amp; discouragement</div>
+    </div>
+  </div>
+
+  <div class="commentary-card gold-card">
+    <div class="card-icon">⚡</div>
+    <div class="card-title">God Said It Three Times</div>
+    <div class="card-body">God told Joshua to "be strong and courageous" in verses 6, 7, and 9. If God had to say it three times, Joshua probably needed to hear it three times. The repetition isn't poetic — it's pastoral. <strong>He knew what Joshua was feeling.</strong> He knows what you're feeling too.</div>
+    <div class="card-ref">Joshua 1:6, 7, 9</div>
+  </div>
+
+  <div class="commentary-card blush-card">
+    <div class="card-icon">😰</div>
+    <div class="card-title">Notice What God Did NOT Say</div>
+    <div class="card-body">God didn't say "be strong because the battle will be easy." He didn't say "be courageous because you're qualified." He said be strong and courageous because <em>I will be with you.</em> The basis for courage is not your capability — <strong>it is His presence.</strong></div>
+  </div>
+
+  <div class="sub-head">Life Application — For Your Season</div>
+  <div class="life-app">
+    <div class="life-app-title">✦ Where You Might Be Right Now</div>
+    <ul>
+      <li><strong>Empty Nester:</strong> God is calling you by a new name — not "Mom-of-young-kids" but something deeper. This is not your ending. This is your commissioning.</li>
+      <li><strong>Homeschool Mom:</strong> The weight is real today. He has gone before you. He knows your children better than you do.</li>
+      <li><strong>9-to-5 Woman:</strong> Threshold moments — promotions, pivots, new roles — all feel like crossing a Jordan. You feel underqualified. Joshua felt the same.</li>
+      <li><strong>Woman in Hormonal Transition:</strong> Your calling does not expire at menopause. Joshua stepped into his biggest assignment as an older man.</li>
+    </ul>
+  </div>
+
+  <div class="sub-head">Reflection Questions</div>
+  <div class="reflection">
+    <div class="reflection-title">💜 Go Deeper</div>
+    <ol>
+      <li>What "Jordan River" are you standing in front of right now — a new season, a hard decision, a calling you've been avoiding?</li>
+      <li>God said "I will be with you" before a single battle was won. How does His presence change the way you see your current situation?</li>
+      <li>What area of your life has God said "go" — but you've been waiting for conditions to be perfect first?</li>
+      <li>Where do <em>you</em> need to hear "be strong and courageous" three times today?</li>
+    </ol>
+  </div>
+
+  <div class="sub-head">Closing Prayer</div>
+  <div class="prayer-box">
+    <div class="prayer-title">🙏 Pray This</div>
+    <p>Lord, you called Joshua forward in the middle of grief and fear. You didn't wait for him to feel ready. Do the same in me. Whatever threshold I'm standing at today — the new season, the hard step, the blank page — remind me that You have already gone before me. I don't need perfect conditions. I just need Your presence. Be with me. I choose courage. Amen.</p>
+  </div>
+</div>
+</div>
+
+<!-- ══════════ WEEK 2 ══════════ -->
+<div id="week2" class="section-anchor">
+<div class="week-block">
+  <span class="week-badge">Week 2</span>
+  <div class="week-title">Faith That Hides in <em>the Window</em></div>
+  <div class="week-chapters">Joshua 2 · Rahab's Story</div>
+  <div class="week-theme">"You don't have to have a perfect past to have a powerful future."</div>
+
+  <p class="week-body">Before the walls come down, a woman lets down a scarlet cord. Rahab was a prostitute living inside Jericho's walls — and she becomes one of the most remarkable women in all of Scripture. She had <em>heard</em> about what God did at the Red Sea years before, and she believed. That faith changed her destiny, her family's destiny, and ultimately placed her name in the genealogy of Jesus.</p>
+
+
+    <div class="word-entry">
+      <div class="word-original">רָהָב</div>
+      <div class="word-transliteration">Rahab</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Rahab"</strong> — Her very name means <em>wide, broad, or proud.</em> Some scholars also connect it to the idea of "storm" or "breadth." This woman's name carried weight — and God chose to write it into the genealogy of His Son.</div>
+      <div class="word-insight">💡 God didn't rename Rahab. He redeemed her name. Whatever your name has been associated with — God can redeem that too.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">חֶסֶד</div>
+      <div class="word-transliteration">Chesed</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Kindness / Covenant love"</strong> — When Rahab asked the spies to show her "kindness" (v.12), she used the word chesed — the same word used for God's unfailing covenant love. She was asking for the kind of loyalty that cannot be broken.</div>
+      <div class="word-insight">💡 Rahab didn't just ask for safety — she asked for chesed. She understood something profound about the God of Israel: He is a covenant-keeping God. And she wanted in.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">תִּקְוָה</div>
+      <div class="word-transliteration">Tiqvah</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Cord / Hope"</strong> — The scarlet cord Rahab hung was called tiqvah — which is also the Hebrew word for <em>hope.</em> She literally hung her hope in the window. The same word is used in Jeremiah 29:11 — "plans to give you a future and a tiqvah."</div>
+      <div class="word-insight">💡 Rahab's cord was her hope made visible. What does your hope look like hanging in your window today? Hope is not passive — it is something you display.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>For You:</strong> You have been given chesed — God's unfailing covenant love. You have been given tiqvah — a living hope. Like Rahab, hang it in your window. Let it be seen. Your past does not disqualify your hope.
+    </div>
+  </div>
+
+  <div class="word-study-block">
+    <div class="word-study-badge">📖 Hebrew & Greek Word Study — Week 2</div>
+    <div class="word-study-title">The Language of Faith & Redemption — Joshua 2</div>
+
+    <div class="word-entry">
+      <div class="word-header">
+        <div>
+          <div class="word-original">חֶסֶד</div>
+          <div class="word-transliteration">Chesed</div>
+          <div class="word-pronunciation">KHEH-sed</div>
+        </div>
+        <div class="word-meta">
+          <span class="strongs-number">Strong's H2617</span>
+          <span class="word-language-badge">Hebrew · Noun</span>
+        </div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> Lovingkindness, steadfast love, covenant mercy, loyal love. This is arguably the most theologically rich word in the entire Old Testament. It describes love that is bound by covenant — love that cannot be broken because it is not based on feeling but on commitment.</div>
+      <div class="word-root"><strong>Root family:</strong> חָסִיד (chasid, H2623) — "godly, faithful one." The Psalms use chasid frequently for those who embody chesed in return to God. Rahab asked for chesed and received it — becoming a chasid herself.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References — Same Word (H2617)</div>
+        <div class="cross-ref-item"><em>Psalm 136</em> — "His chesed endures forever" — repeated 26 times in one psalm. God wants you to know this.</div>
+        <div class="cross-ref-item"><em>Lamentations 3:22–23</em> — "Because of the Lord's chesed we are not consumed; His compassions never fail."</div>
+        <div class="cross-ref-item"><em>Micah 6:8</em> — "Love chesed, do justly, walk humbly with your God."</div>
+        <div class="cross-ref-item"><em>Ruth 1:8</em> — Naomi blesses Ruth with chesed — same word, another unlikely woman receiving God's covenant love.</div>
+      </div>
+      <div class="word-insight">💡 Rahab used chesed in Joshua 2:12 — she asked for the highest form of love from the spies. She knew something about God's character before she knew Him personally. Faith can begin with what you have heard. She heard about the Red Sea. That was enough.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-header">
+        <div>
+          <div class="word-original">תִּקְוָה</div>
+          <div class="word-transliteration">Tiqvah</div>
+          <div class="word-pronunciation">tik-VAH</div>
+        </div>
+        <div class="word-meta">
+          <span class="strongs-number">Strong's H8615</span>
+          <span class="word-language-badge">Hebrew · Noun</span>
+        </div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> Hope, expectation — but also literally: a cord, a line, a thread. The SAME Hebrew word means both "hope" and "cord." When Rahab hung the scarlet cord (tiqvah) in her window, she was literally hanging her hope. This is not coincidence — it is divine poetry.</div>
+      <div class="word-root"><strong>Root family:</strong> קָוָה (qavah, H6960) — "to wait, to hope, to look eagerly for." Isaiah 40:31 uses this root: "Those who wait (qavah) upon the Lord shall renew their strength."</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References — Same Word (H8615)</div>
+        <div class="cross-ref-item"><em>Jeremiah 29:11</em> — "Plans to give you a future and a tiqvah (hope)." — God's promise uses Rahab's word.</div>
+        <div class="cross-ref-item"><em>Proverbs 23:18</em> — "Surely there is a future, and your tiqvah will not be cut off."</div>
+        <div class="cross-ref-item"><em>Job 17:15</em> — Job asks "where is my tiqvah?" — even in suffering, hope is the question.</div>
+      </div>
+      <div class="word-insight">💡 The scarlet cord and the word hope are the same in Hebrew. Every time you cling to hope, you are hanging a tiqvah in your window — a visible declaration that you believe rescue is coming. Your hope is not passive. It is a scarlet cord that marks your house for salvation.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-header">
+        <div>
+          <div class="word-original">אֱמוּנָה</div>
+          <div class="word-transliteration">Emunah</div>
+          <div class="word-pronunciation">eh-moo-NAH</div>
+        </div>
+        <div class="word-meta">
+          <span class="strongs-number">Strong's H530</span>
+          <span class="word-language-badge">Hebrew · Noun</span>
+        </div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> Faithfulness, steadiness, firmness, fidelity. This is the word behind "faith" in the Old Testament — and critically, it is rooted in ACTION not feeling. Emunah describes a wall that stands firm, a pillar that does not wobble, hands that do not drop what they're holding.</div>
+      <div class="word-root"><strong>Root family:</strong> אָמֵן (amen, H543) — Yes, the same root as "Amen!" When you say amen you are declaring emunah — "this is firm, this is trustworthy, this stands." Hebrews 11:31 calls Rahab a woman of pistis (Greek for faith) — the New Testament equivalent of emunah.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References — Faith in Action</div>
+        <div class="cross-ref-item"><em>Habakkuk 2:4</em> — "The righteous shall live by his emunah (faith/faithfulness)." Paul quotes this in Romans, Galatians, and Hebrews.</div>
+        <div class="cross-ref-item"><em>Hebrews 11:31</em> — Rahab listed in the Hall of Faith — her pistis saved her household.</div>
+        <div class="cross-ref-item"><em>James 2:25</em> — "Was not Rahab the prostitute considered righteous for what she did?" — emunah proven by action.</div>
+      </div>
+      <div class="word-insight">💡 Rahab's faith was not a feeling — it was emunah — firm, steady, action-based trust. She hid the spies. She hung the cord. She gathered her family. Faith without action in Hebrew is not faith at all. What action does your faith require today?</div>
+    </div>
+
+    <div class="word-application">
+      <strong>BLB Study Action:</strong> Look up H2617 (chesed) in Blue Letter Bible and read the full lexicon entry. Then search "chesed" in the concordance and read the first 10 occurrences. Notice who receives chesed and under what circumstances. You will find yourself in those stories.
+    </div>
+    <div class="blb-note">📱 Blue Letter Bible: Joshua 2:12 → "kindness" → H2617 → Full Lexicon + Concordance</div>
+  </div>
+
+  <div class="sub-head">Key Scripture</div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 2:9–11</div>
+    <div class="scripture-text">
+      "I know that <span class="hl-gold">the Lord has given you this land</span> and that a <span class="hl-blush">great fear of you has fallen on us</span>, so that <span class="hl-blush">all who live in this country are melting in fear</span> because of you... for <span class="hl-gold">the Lord your God is God in heaven above and on the earth below.</span>"
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.9–11 Key</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = Rahab's declaration of God's power</div>
+      <div class="legend-item"><span class="legend-swatch blush"></span> Blush = the fear that gripped everyone else</div>
+    </div>
+  </div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 2:18–19 · The Scarlet Cord</div>
+    <div class="scripture-text">
+      "Unless, when we enter the land, you have <span class="hl-teal">tied this scarlet cord in the window</span> through which you let us down... <span class="hl-gold">then we will be bound by this oath you made us swear.</span>"
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.18 Key</div>
+      <div class="legend-item"><span class="legend-swatch teal"></span> Teal = the act of faith (the cord in the window)</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God's covenant protection attached to it</div>
+    </div>
+  </div>
+
+  <div class="commentary-card blush-card">
+    <div class="card-icon">🪟</div>
+    <div class="card-title">The Scarlet Cord = Grace Extended</div>
+    <div class="card-body">The cord wasn't red by accident. <em>Scarlet speaks of blood — of redemption.</em> Rahab hung her faith publicly in her window. One act of trust — visible, bold, and hanging there for all to see — protected her entire household. <strong>Your visible faith blesses more than just you.</strong></div>
+    <div class="card-ref">Joshua 2:21</div>
+  </div>
+
+  <div class="commentary-card gold-card">
+    <div class="card-icon">👑</div>
+    <div class="card-title">From Jericho's Wall to Jesus' Family Tree</div>
+    <div class="card-body">Rahab is named in Matthew 1:5 in the genealogy of Christ. A Canaanite prostitute. An outsider. A woman with a past. <strong>God doesn't disqualify the people the world writes off.</strong> He puts them in the most important story ever told.</div>
+    <div class="card-ref">Matthew 1:5 · Hebrews 11:31</div>
+  </div>
+
+  <div class="sub-head">Life Application</div>
+  <div class="life-app">
+    <div class="life-app-title">✦ Rahab Speaks to the Woman Who Feels Disqualified</div>
+    <ul>
+      <li>Your past does not determine your position in God's story.</li>
+      <li>Rahab acted on what she had <em>heard</em> about God — not what she had personally experienced yet. Faith can start with secondhand testimony.</li>
+      <li>The scarlet cord is a picture of grace extended. <strong>You are not too far gone.</strong></li>
+      <li>Her courage protected her whole family. <em>Your obedience ripples further than you know.</em></li>
+    </ul>
+  </div>
+
+  <div class="sub-head">Reflection Questions</div>
+  <div class="reflection">
+    <div class="reflection-title">💜 Go Deeper</div>
+    <ol>
+      <li>What parts of your story have you decided disqualify you from being used by God?</li>
+      <li>Rahab acted on what she had heard — not what she had experienced. Is there something you know to be true about God that you haven't fully trusted yet?</li>
+      <li>Is there someone in your life you've written off as "too far gone"? What does Rahab's story say to that?</li>
+      <li>What is your "scarlet cord" right now — the visible, public act of faith God is asking you to make?</li>
+    </ol>
+  </div>
+
+  <div class="sub-head">Closing Prayer</div>
+  <div class="prayer-box">
+    <div class="prayer-title">🙏 Pray This</div>
+    <p>God, thank You for Rahab. Thank You that You use the unexpected, the imperfect, the ones who don't come from the right place or the right past. I give You the parts of my story I'm ashamed of. I give You the chapters I'd rather skip. Write something beautiful out of all of it. I hang my scarlet cord in the window today. Amen.</p>
+  </div>
+</div>
+</div>
+
+<!-- ══════════ WEEK 3 ══════════ -->
+<div id="week3" class="section-anchor">
+<div class="week-block">
+  <span class="week-badge">Week 3</span>
+  <div class="week-title">Step Into <em>the Water First</em></div>
+  <div class="week-chapters">Joshua 3–4 · Crossing the Jordan</div>
+  <div class="week-theme">"The miracle happened when their feet got wet."</div>
+
+  <p class="week-body">The Jordan River was at flood stage. God didn't part it before they stepped in — He parted it <strong>when the priests put their feet in the water.</strong> This is one of the most important moments in all of Scripture for understanding how faith works: <em>obedience precedes the miracle.</em> Then God commanded 12 stones to be stacked as a memorial — so future generations would ask "what do these stones mean?" and hear the story.</p>
+
+
+    <div class="word-entry">
+      <div class="word-original">עָבַר</div>
+      <div class="word-transliteration">Avar</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Cross over / Pass through"</strong> — This is the primary action word of chapters 3–4. It means to pass over, to cross, to transition. It is used over 550 times in the Old Testament and always implies movement — leaving one place and entering another.</div>
+      <div class="word-insight">💡 God never asked Israel to stay comfortable at the edge. He commanded avar — cross over. You cannot receive what's on the other side without leaving what's on this side.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">אֶבֶן</div>
+      <div class="word-transliteration">Even</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Stone / Memorial"</strong> — The 12 stones taken from the Jordan were even — ordinary river stones made extraordinary by assignment. God chose common things to mark uncommon moments.</div>
+      <div class="word-insight">💡 Your memorial stones don't have to be dramatic. They can be ordinary moments — a text from a friend at the right time, an unexpected provision, a peace that made no sense. Stack them anyway.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">זָכַר</div>
+      <div class="word-transliteration">Zakar</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Remember"</strong> — The purpose of the stones was zakar — to remember. In Hebrew, remembering is never merely mental. It is active. To zakar is to act on what you recall — to let the memory change your present behavior.</div>
+      <div class="word-insight">💡 When God says "remember," He means — let what I did then change how you live now. Fear loses its power when zakar is practiced. Remember out loud.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>For You:</strong> What avar moment is God calling you to right now? What have you been standing at the edge of, waiting to cross? And what even — what memorial stone — can you stack to remember His faithfulness from last time?
+    </div>
+  </div>
+
+  <div class="word-study-block">
+    <div class="word-study-badge">📖 Hebrew Word Study — Week 3</div>
+    <div class="word-study-title">The Language of Crossing Over — Joshua 3–4</div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">עָבַר</div><div class="word-transliteration">Avar</div><div class="word-pronunciation">aw-VAR</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H5674</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To pass over, to cross, to transition from one place to another. Used 553 times in the OT — one of the most common verbs in Hebrew. It always implies leaving something behind to enter something new.</div>
+      <div class="word-root"><strong>Root family:</strong> עֵבֶר (ever, H5676) — "the other side." The word "Hebrew" (Ivri) comes from this same root — Abraham was called a Hebrew because he crossed over from Mesopotamia to Canaan. To be a Hebrew is to be a crosser-over.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H5674)</div>
+        <div class="cross-ref-item"><em>Genesis 12:6</em> — Abraham avar'd through Canaan — the first crossing of promise.</div>
+        <div class="cross-ref-item"><em>Exodus 12:12</em> — God said "I will pass over (avar) Egypt" — the original Passover.</div>
+        <div class="cross-ref-item"><em>Isaiah 43:2</em> — "When you pass through (avar) waters, I will be with you."</div>
+      </div>
+      <div class="word-insight">💡 You cannot avar without leaving. The same word that described Israel crossing the Jordan describes Abraham leaving Ur, and God passing over Egypt. Every great move of God requires someone willing to cross.</div>
+    </div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">זָכַר</div><div class="word-transliteration">Zakar</div><div class="word-pronunciation">zaw-KAR</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H2142</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To remember, but in Hebrew — not merely mentally. Zakar is to act on what you remember. When God "remembers" His covenant, He acts. When Israel was commanded to zakar, they were to let memory change present behavior.</div>
+      <div class="word-root"><strong>Root family:</strong> זִכָּרוֹן (zikkaron, H2146) — "memorial, reminder." The 12 stones were a zikkaron — a physical object to trigger zakar. God knows you need tangible things to help you remember intangible truths.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H2142)</div>
+        <div class="cross-ref-item"><em>Genesis 8:1</em> — "God zakar'd Noah" — and then acted. Divine remembering always produces divine action.</div>
+        <div class="cross-ref-item"><em>Psalm 103:14</em> — "He zakar's that we are dust" — God remembers your frailty with compassion.</div>
+        <div class="cross-ref-item"><em>Luke 22:19</em> — "Do this in remembrance (Greek: anamnesis) of me" — the Lord's Supper is a zikkaron.</div>
+      </div>
+      <div class="word-insight">💡 The Communion table, the 12 stones, your journal, your prayer list — these are all zikkaron. God designed us to need physical reminders of spiritual realities. Stack your stones. Write it down. Build your memorial.</div>
+    </div>
+    <div class="word-application">
+      <strong>BLB Study Action:</strong> Search H5674 (avar) in the concordance. Find 5 crossings in Scripture and notice the pattern: what was left behind, what was entered, and what God did in between. Your crossing has the same pattern.
+    </div>
+    <div class="blb-note">📱 Blue Letter Bible: Joshua 3:1 → "crossed" → H5674 → Concordance</div>
+  </div>
+
+  <div class="sub-head">Key Scripture</div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 3:13–16</div>
+    <div class="scripture-text">
+      "And as soon as <span class="hl-teal">the priests who carry the ark of the Lord — the Lord of all the earth — set foot in the Jordan</span>, its waters flowing downstream will be cut off and <span class="hl-gold">stand up in a heap.</span>"
+      <br><br>
+      "Yet as soon as <span class="hl-teal">the priests who carried the ark reached the Jordan and their feet touched the water's edge</span>, <span class="hl-gold">the water from upstream stopped flowing</span>... The priests who carried the ark of the covenant of the Lord stopped in the middle of the Jordan and <span class="ul-purple">stood firm on dry ground</span>, while all Israel passed by."
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.13–16 Key</div>
+      <div class="legend-item"><span class="legend-swatch teal"></span> Teal = their action / the step of obedience</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God's miraculous response</div>
+      <div class="legend-item"><span class="legend-swatch purple"></span> Purple underline = standing firm — courage in action</div>
+    </div>
+  </div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 4:6–7 · The 12 Stones</div>
+    <div class="scripture-text">
+      "...to serve as a sign among you. In the future, <span class="hl-teal">when your children ask you, 'What do these stones mean?'</span> tell them that <span class="hl-gold">the flow of the Jordan was cut off before the ark of the covenant of the Lord</span>. These stones are to be <span class="ul-purple">a memorial to the people of Israel forever.</span>"
+    </div>
+  </div>
+
+  <div class="commentary-card teal-card">
+    <div class="card-icon">👣</div>
+    <div class="card-title">Feet First, Then the Miracle</div>
+    <div class="card-body">The priests had to get their feet wet before God moved the water. This is the pattern of faith throughout Scripture. <em>God rarely parts the sea before you walk toward it.</em> The step of faith is not after the miracle — <strong>it is the trigger for it.</strong></div>
+    <div class="card-ref">Joshua 3:15</div>
+  </div>
+
+  <div class="commentary-card gold-card">
+    <div class="card-icon">🪨</div>
+    <div class="card-title">Stack Your Stones</div>
+    <div class="card-body">God told Joshua to build a memorial so the story could be told to the next generation. What are your 12 stones? The prayers answered. The impossible provision. The moment God showed up. <strong>If you don't stack them, you'll forget them — and so will your kids.</strong></div>
+    <div class="card-ref">Joshua 4:21–24</div>
+  </div>
+
+  <div class="sub-head">Life Application</div>
+  <div class="life-app">
+    <div class="life-app-title">✦ Your Flood-Stage Jordan</div>
+    <ul>
+      <li><strong>Homeschool Mom:</strong> You stepped into something overwhelming — and God met you there. That is a stone worth stacking.</li>
+      <li><strong>Career Woman:</strong> You sent the application, made the call, said yes before you felt ready — and God showed up on the other side.</li>
+      <li><strong>Woman in Menopause:</strong> Your body changed without your permission. God is asking you to trust Him even when you feel out of control.</li>
+      <li><strong>Every Woman:</strong> What 12 stones would you stack? Build your memorial. Tell the story out loud.</li>
+    </ul>
+  </div>
+
+  <div class="sub-head">Reflection Questions</div>
+  <div class="reflection">
+    <div class="reflection-title">💜 Go Deeper</div>
+    <ol>
+      <li>Where are you waiting for the waters to part before you step in — when God may be waiting for you to step in first?</li>
+      <li>What are your 12 stones? Name at least three specific moments where God clearly came through for you.</li>
+      <li>How do you pass your memorial stones to the next generation — your kids, nieces, younger women?</li>
+      <li>What does "obedience precedes the miracle" mean for a specific decision you're facing right now?</li>
+    </ol>
+  </div>
+
+  <div class="sub-head">Closing Prayer</div>
+  <div class="prayer-box">
+    <div class="prayer-title">🙏 Pray This</div>
+    <p>Father, You parted the Jordan when feet hit the water — not before. Forgive me for waiting on the shore when You're asking me to step. Give me the courage to move before I see the way clear. And remind me to stack my stones — to remember what You've done so that fear doesn't make me forget Your faithfulness. Amen.</p>
+  </div>
+</div>
+</div>
+
+<!-- ══════════ WEEK 4 ══════════ -->
+<div id="week4" class="section-anchor">
+<div class="week-block">
+  <span class="week-badge">Week 4</span>
+  <div class="week-title">The Walls Come <em>Tumbling Down</em></div>
+  <div class="week-chapters">Joshua 5–6 · Jericho</div>
+  <div class="week-theme">"God's strategy doesn't always make sense — until the walls fall."</div>
+
+  <p class="week-body">March around the city once a day for six days. On day seven, march seven times, blow the trumpets, and shout. By any military logic, this is absurd. But Jericho fell — not because of superior strategy, but because of radical obedience to a plan that looked foolish from the outside. Chapter 5 also shows us something easy to skip: <strong>before the battle, God told them to stop and worship.</strong> The inner life always comes before the outer win.</p>
+
+
+    <div class="word-entry">
+      <div class="word-original">חֵרֶם</div>
+      <div class="word-transliteration">Cherem</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Devoted / Set apart for destruction"</strong> — Jericho was placed under cherem — completely set apart for God. Nothing could be taken. This was not cruelty; it was holiness. The first fruits of Canaan belonged entirely to God.</div>
+      <div class="word-insight">💡 What walls in your life need to be placed under cherem — completely surrendered to God with nothing held back? Half-surrender is what got Achan in trouble.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">שׁוֹפָר</div>
+      <div class="word-transliteration">Shofar</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Ram's horn / Trumpet"</strong> — The shofar was blown at the most sacred moments in Israel — New Year, Jubilee, battle, and the presence of God. Its sound was a declaration: God is here, something is changing, pay attention.</div>
+      <div class="word-insight">💡 The shofar didn't knock the walls down — the obedience did. But the sound announced what God was about to do. Your praise is your shofar. Sound it before the breakthrough, not after.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">רוּעַ</div>
+      <div class="word-transliteration">Rua</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Shout / War cry"</strong> — The shout in verse 20 was rua — a battle cry, a shout of alarm and triumph simultaneously. It is also used in Psalm 100:1 — "Make a joyful noise to the Lord." The same shout used in worship was used in war.</div>
+      <div class="word-insight">💡 Your worship and your warfare are the same sound. When you praise God in the middle of your battle, you are doing exactly what brought Jericho down.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>For You:</strong> What cherem moment is God asking of you — complete surrender, nothing held back? Blow your shofar — let your praise go up before the breakthrough comes. Then rua — shout. The walls are already coming down.
+    </div>
+  </div>
+
+  <div class="word-study-block">
+    <div class="word-study-badge">📖 Hebrew Word Study — Week 4</div>
+    <div class="word-study-title">The Language of Battle & Worship — Joshua 6</div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">שׁוֹפָר</div><div class="word-transliteration">Shofar</div><div class="word-pronunciation">sho-FAR</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H7782</span><span class="word-language-badge">Hebrew · Noun</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> Ram's horn trumpet. Blown at the most sacred and significant moments in Israel's calendar: Rosh Hashanah (New Year), Yom Kippur (Day of Atonement), Jubilee Year, the giving of the Law at Sinai, and in battle. Every blast declared: something is shifting, God is moving, pay attention.</div>
+      <div class="word-root"><strong>Root family:</strong> Related to שָׁפַר (shafar) — "to be beautiful, to be pleasing." The shofar's sound was considered beautiful to God — the sound of obedience and declaration.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H7782)</div>
+        <div class="cross-ref-item"><em>Exodus 19:16–19</em> — Shofar blown at Sinai when God descended. The same instrument at Jericho.</div>
+        <div class="cross-ref-item"><em>Leviticus 25:9</em> — Shofar announces the Year of Jubilee — freedom, restoration, return.</div>
+        <div class="cross-ref-item"><em>1 Thessalonians 4:16</em> — "The Lord will descend with the shofar of God" — the final trumpet.</div>
+      </div>
+      <div class="word-insight">💡 The same instrument that announced God's presence at Sinai, declared Jubilee freedom, and brought down Jericho will also announce Christ's return. Your praise participates in something cosmic — not just emotional.</div>
+    </div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">רוּעַ</div><div class="word-transliteration">Rua</div><div class="word-pronunciation">roo-AH</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H7321</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To shout, to give a war cry, to sound an alarm — but also used for shouts of joy and worship. Psalm 100:1 uses this exact word: "Shout (rua) joyfully to the Lord." The battle cry and the worship cry are the same sound in Hebrew.</div>
+      <div class="word-root"><strong>Root family:</strong> תְּרוּעָה (teruah, H8643) — "a shout, a signal blast." The Feast of Trumpets (Rosh Hashanah) is literally called "Yom Teruah" — Day of Shouting.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H7321)</div>
+        <div class="cross-ref-item"><em>Psalm 47:1</em> — "Clap your hands, all peoples; rua to God with a voice of joy."</div>
+        <div class="cross-ref-item"><em>Ezra 3:11–12</em> — People rua'd so loudly at the temple foundation that the sound was heard far away.</div>
+        <div class="cross-ref-item"><em>Job 38:7</em> — "The morning stars sang together and all the angels shouted (rua) for joy" at creation.</div>
+      </div>
+      <div class="word-insight">💡 When you praise God loudly — in your car, in your kitchen, in the hard season — you are rua-ing. The same sound that brought down Jericho, that the angels used at creation, that Israel used in their greatest victories. Your praise is warfare.</div>
+    </div>
+    <div class="word-application">
+      <strong>BLB Study Action:</strong> Look up H7321 (rua) and read the full concordance. Make two columns: times it's used in battle, and times it's used in worship. You will discover they are nearly indistinguishable. That is not an accident.
+    </div>
+    <div class="blb-note">📱 Blue Letter Bible: Joshua 6:5 → "shout" → H7321 → Concordance + Lexicon</div>
+  </div>
+
+  <div class="sub-head">Key Scripture</div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 6:2–5 · God's Battle Plan</div>
+    <div class="scripture-text">
+      "Then <span class="hl-gold">the Lord said to Joshua: 'See, I have delivered Jericho into your hands</span>, along with its king and its fighting men. March around the city once with all the armed men. <span class="ul-teal">Do this for six days.</span> Have seven priests carry trumpets of rams' horns in front of the ark. <span class="ul-teal">On the seventh day, march around the city seven times</span>, with the priests blowing the trumpets. When you hear them sound a long blast on the trumpets, have the whole army <span class="hl-teal">give a loud shout</span>; then <span class="hl-gold">the wall of the city will collapse</span> and the army will go up, every man straight in.'"
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.2–5 Key</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God declares the victory in advance / His miraculous act</div>
+      <div class="legend-item"><span class="legend-swatch teal"></span> Teal = Israel's acts of obedience (march, shout, blow)</div>
+    </div>
+  </div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 6:20 · The Collapse</div>
+    <div class="scripture-text">
+      "When the trumpets sounded, <span class="hl-teal">the army shouted</span>, and at the sound of the trumpet, when the men gave a loud shout, <span class="hl-gold">the wall collapsed</span>; so <span class="ul-teal">everyone charged straight in</span>, and <span class="hl-gold">they took the city.</span>"
+    </div>
+  </div>
+
+  <div class="commentary-card gold-card">
+    <div class="card-icon">🎺</div>
+    <div class="card-title">Worship Before the Battle</div>
+    <div class="card-body">God interrupted battle preparations to require worship and covenant observance (ch. 5). In the busyness of your season — homeschooling, work deadlines, hormonal chaos — <em>worship is not a luxury.</em> <strong>It is your war strategy.</strong> The inner life always prepares the outer victory.</div>
+    <div class="card-ref">Joshua 5:2–12</div>
+  </div>
+
+  <div class="commentary-card blush-card">
+    <div class="card-icon">🧱</div>
+    <div class="card-title">Name Your Walls</div>
+    <div class="card-body">Every woman has a Jericho — a wall that seems immovable. The wall of <em>fear</em> that keeps you from your calling. The wall of <em>comparison</em>. The wall of <em>past identity</em>. The wall of <em>people-pleasing.</em> God's strategy for walls is rarely what we'd expect. <strong>Walk it anyway. Shout anyway.</strong></div>
+  </div>
+
+  <div class="sub-head">Life Application</div>
+  <div class="life-app">
+    <div class="life-app-title">✦ Your "Jericho" — the Wall That Needs to Come Down</div>
+    <ul>
+      <li>The wall of fear that keeps you from stepping into your calling</li>
+      <li>The wall of people-pleasing that holds you back from what God is asking</li>
+      <li>The wall of comparison — always measuring your life against someone else's</li>
+      <li>The wall of past identity — who you used to be keeping you from who you're becoming</li>
+      <li><em>Sometimes the strategy God gives looks strange. Walk it anyway. Shout anyway.</em></li>
+    </ul>
+  </div>
+
+  <div class="sub-head">Reflection Questions</div>
+  <div class="reflection">
+    <div class="reflection-title">💜 Go Deeper</div>
+    <ol>
+      <li>What "wall" in your life needs to come down — and what has God been asking you to do that seems too simple or too strange?</li>
+      <li>Where have you been substituting strategy for surrender?</li>
+      <li>What does your spiritual preparation look like before your biggest challenges?</li>
+      <li>Is there a wall you've been trying to knock down in your own strength — and what would it look like to hand that fully to God?</li>
+    </ol>
+  </div>
+
+  <div class="sub-head">Closing Prayer</div>
+  <div class="prayer-box">
+    <div class="prayer-title">🙏 Pray This</div>
+    <p>Lord, the walls in my life feel so solid. I've been trying to negotiate with them, go around them, pretend they aren't there. But You are a wall-breaker. I name the walls today — fear, shame, comparison, doubt — and I hand them to You. Show me the steps of obedience that look foolish to the world but lead to breakthrough. I'll march. I'll shout. Amen.</p>
+  </div>
+</div>
+</div>
+
+<!-- ══════════ WEEK 5 ══════════ -->
+<div id="week5" class="section-anchor">
+<div class="week-block">
+  <span class="week-badge">Week 5</span>
+  <div class="week-title">When You <em>Stumble</em> in the Promised Land</div>
+  <div class="week-chapters">Joshua 7–8 · Achan & Ai</div>
+  <div class="week-theme">"Defeat is not the end. It's an invitation to come clean."</div>
+
+  <p class="week-body">After the stunning victory at Jericho, Israel loses at a tiny city called Ai. The reason breaks your heart: one man, Achan, had hidden stolen goods in his tent. <strong>Hidden sin always costs more than we think</strong> — and rarely stays hidden forever. But God doesn't abandon Israel. He exposes the problem so He can restore them. <em>The same God who allowed the defeat orchestrated the comeback.</em></p>
+
+
+    <div class="word-entry">
+      <div class="word-original">עָכַר</div>
+      <div class="word-transliteration">Akar</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Trouble / To stir up / To make turbid"</strong> — Achan's name comes from this root word — akar — meaning to bring trouble, to disturb, to muddy clear water. His very name prophesied his role in Israel's story.</div>
+      <div class="word-insight">💡 Hidden sin muddies clear water. It doesn't stay contained. What we bury affects everything around us — our family, our calling, our peace. This is why God takes it so seriously.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">חָטָא</div>
+      <div class="word-transliteration">Chata</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Sin / Miss the mark"</strong> — The primary Hebrew word for sin literally means to miss the target — like an archer whose arrow falls short. It implies not arriving where you were aimed. Sin is always a missing — of God's best, of your calling, of your purpose.</div>
+      <div class="word-insight">💡 Sin doesn't just break rules — it causes you to miss. Miss the life God designed. Miss the fullness of your calling. The good news? You can pick up another arrow.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">שׁוּב</div>
+      <div class="word-transliteration">Shuv</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Return / Repent / Turn back"</strong> — After the defeat at Ai, God's instruction was essentially shuv — turn back, return to Me. This word is the heartbeat of restoration in the Old Testament. Repentance in Hebrew is not just feeling sorry — it is physically turning around.</div>
+      <div class="word-insight">💡 Shuv is active. It is a direction change. You don't just feel differently — you go differently. That's why the second battle at Ai was a victory. They had turned around.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>For You:</strong> What has chata — missed the mark — in your life lately? God is not asking for perfection. He is asking for shuv — turn back toward Him. The comeback at Ai is available to you today.
+    </div>
+  </div>
+
+  <div class="word-study-block">
+    <div class="word-study-badge">📖 Hebrew Word Study — Week 5</div>
+    <div class="word-study-title">The Language of Sin & Restoration — Joshua 7</div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">חָטָא</div><div class="word-transliteration">Chata</div><div class="word-pronunciation">khaw-TAW</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H2398</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To miss the mark, to go wrong, to incur guilt. Originally an archery term — the arrow that fails to reach its target. Sin in Hebrew is not primarily moral failure — it is missing your designed purpose and destination. You were aimed at something. Sin causes the arrow to fall short.</div>
+      <div class="word-root"><strong>Root family:</strong> חַטָּאת (chatta't, H2403) — "sin offering." The same root becomes the sacrificial system — because God provided a way to restore what was missed. The sin offering (chatta't) was also called "the de-sinning."</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H2398)</div>
+        <div class="cross-ref-item"><em>Genesis 4:7</em> — "Sin (chata) is crouching at the door" — the first use after the fall. Sin waits.</div>
+        <div class="cross-ref-item"><em>Psalm 51:4</em> — David: "Against You only have I sinned (chata)" — after his greatest failure, the deepest repentance.</div>
+        <div class="cross-ref-item"><em>Romans 3:23</em> — "All have sinned (Greek: hamartano — same archery concept) and fall short of the glory of God."</div>
+      </div>
+      <div class="word-insight">💡 You were designed to hit a specific target — your calling, your purpose, your glory in God. Sin is what causes you to miss it. But the chatta't — the sin offering — existed precisely because God always made a way back to the target. Jesus is your chatta't.</div>
+    </div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">שׁוּב</div><div class="word-transliteration">Shuv</div><div class="word-pronunciation">SHOOV</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H7725</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To return, to turn back, to repent. Used over 1,050 times in the OT — the most common word for repentance. Critically: shuv is physical. You turn your body in a new direction. Repentance in Hebrew is not primarily feeling sorry — it is changing direction.</div>
+      <div class="word-root"><strong>Root family:</strong> תְּשׁוּבָה (teshuvah, H8666) — "repentance, return." The Jewish New Year season (Rosh Hashanah to Yom Kippur) is called the "Days of Teshuvah" — ten days of returning to God. Shuv is the heartbeat of the entire Hebrew calendar.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H7725)</div>
+        <div class="cross-ref-item"><em>Joel 2:12–13</em> — "Return (shuv) to Me with all your heart." God's invitation is always shuv.</div>
+        <div class="cross-ref-item"><em>Malachi 3:7</em> — "Return (shuv) to Me and I will return (shuv) to you." Repentance triggers God's return too.</div>
+        <div class="cross-ref-item"><em>Luke 15:20</em> — The prodigal son "shuv'd" — "he arose and came to his father." Jesus illustrated shuv perfectly.</div>
+      </div>
+      <div class="word-insight">💡 The prodigal son's repentance was shuv — he got up and walked home. Not just felt bad about the pigpen — walked home. Your repentance is complete when your feet move. What direction do you need to turn today?</div>
+    </div>
+    <div class="word-application">
+      <strong>BLB Study Action:</strong> Search H7725 (shuv) in the concordance. Find the verse where God Himself "shuv's" toward His people after they repent. Notice: repentance is always two-directional. You turn toward God — and He turns toward you.
+    </div>
+    <div class="blb-note">📱 Blue Letter Bible: Joshua 7:12 → "turned" → H7725 → Concordance</div>
+  </div>
+
+  <div class="sub-head">Key Scripture</div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 7:10–12 · The Diagnosis</div>
+    <div class="scripture-text">
+      "The Lord said to Joshua, <span class="hl-gold">'Stand up! What are you doing down on your face? Israel has sinned;</span> they have violated my covenant, which I commanded them to keep. <span class="hl-blush">They have taken some of the devoted things; they have stolen, they have lied</span>, they have put them with their own possessions. <span class="hl-blush">That is why the Israelites cannot stand against their enemies</span>... <span class="hl-gold">I will not be with you anymore unless you destroy whatever among you is devoted to destruction.</span>'"
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.10–12 Key</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God's clear word — the diagnosis and the standard</div>
+      <div class="legend-item"><span class="legend-swatch blush"></span> Blush = the hidden sin and its consequence</div>
+    </div>
+  </div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 8:1 · The Comeback</div>
+    <div class="scripture-text">
+      "Then the Lord said to Joshua, <span class="hl-gold">'Do not be afraid; do not be discouraged. Take the whole army with you, and go up and attack Ai.</span> For I have <span class="hl-gold">delivered into your hands the king of Ai, his people, his city and his land.</span>'"
+    </div>
+  </div>
+
+  <div class="commentary-card blush-card">
+    <div class="card-icon">🏕️</div>
+    <div class="card-title">The Hidden Thing in the Tent</div>
+    <div class="card-body">Achan buried his treasure under the tent floor — private, hidden, out of sight. <em>But it cost Israel 36 lives and a military defeat.</em> What we hide doesn't stay contained. Hidden sin creates hidden friction in every area of life. <strong>God exposes to restore, not to condemn.</strong></div>
+    <div class="card-ref">Joshua 7:21</div>
+  </div>
+
+  <div class="commentary-card gold-card">
+    <div class="card-icon">🔁</div>
+    <div class="card-title">The Pattern: Confession → Comeback</div>
+    <div class="card-body">After the exposure came the cleansing. After the cleansing came chapter 8 — <em>God said "go again" to the same city they just failed at.</em> The comeback always starts with honesty before God. Not perfection. <strong>Just truth.</strong> Ai fell the second time.</div>
+    <div class="card-ref">Joshua 8:1–2</div>
+  </div>
+
+  <div class="sub-head">Life Application</div>
+  <div class="life-app">
+    <div class="life-app-title">✦ What's Hidden in Your Tent?</div>
+    <ul>
+      <li>What are you hiding — resentment, comparison, a habit, a secret, an unconfessed hurt?</li>
+      <li>Defeat in one area of life often signals something unaddressed underneath.</li>
+      <li>God's correction is not rejection. He exposes to restore, not to condemn.</li>
+      <li><strong>The comeback always starts with honesty before God.</strong> Not perfection — just truth.</li>
+    </ul>
+  </div>
+
+  <div class="sub-head">Reflection Questions</div>
+  <div class="reflection">
+    <div class="reflection-title">💜 Go Deeper</div>
+    <ol>
+      <li>Is there something "hidden in your tent" — a pattern, a secret — that may be creating friction in your life right now?</li>
+      <li>How do you respond to defeat and failure? Do you fall on your face like Joshua — or do you run and hide?</li>
+      <li>What would it mean to you to know that God's correction is always an act of love?</li>
+      <li>What does the comeback from Ai teach you about trying again after a stumble?</li>
+    </ol>
+  </div>
+
+  <div class="sub-head">Closing Prayer</div>
+  <div class="prayer-box">
+    <div class="prayer-title">🙏 Pray This</div>
+    <p>God, I don't want hidden things in my tent. Search me. If there's something I've buried — shame I've packed away, a habit I've made peace with that You haven't — bring it to the light. Not to condemn me, but to free me. I trust that Your correction leads to comeback. I want to try again. With nothing hidden. Amen.</p>
+  </div>
+</div>
+</div>
+
+<!-- ══════════ WEEK 6 ══════════ -->
+<div id="week6" class="section-anchor">
+<div class="week-block">
+  <span class="week-badge">Week 6</span>
+  <div class="week-title">Fighting for What <em>Belongs to You</em></div>
+  <div class="week-chapters">Joshua 9–12 · The Campaigns</div>
+  <div class="week-theme">"God will fight for you — but consult Him before the treaty."</div>
+
+  <p class="week-body">Chapters 9–12 are a whirlwind of battles, alliances, and miraculous moments. <strong>The sun stands still.</strong> Joshua fights five kings at once. God fights for Israel in ways that defy explanation. But chapter 9 contains a quiet warning: Israel made a treaty with the Gibeonites <em>without consulting God</em> — and it cost them. Two lessons live side by side: God will fight your impossible battles, AND — ask before you act.</p>
+
+
+    <div class="word-entry">
+      <div class="word-original">דָּמַם</div>
+      <div class="word-transliteration">Damam</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Be still / Stand silent / Stop"</strong> — When Joshua commanded the sun to "stand still," the word used is damam — to be silent, to pause, to stop completely. The same word is used in Psalm 46:10 — "Be still and know that I am God."</div>
+      <div class="word-insight">💡 The same God who told the sun to damam — stop — can stop what is racing out of control in your life. Nothing is too fast, too big, or too cosmic for Him to pause.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">שָׁאַל</div>
+      <div class="word-transliteration">Sha'al</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Ask / Inquire / Request"</strong> — Israel's mistake in chapter 9 was that they did not sha'al — did not ask, did not inquire of God. This simple act of asking would have changed everything. The word implies leaning into someone wiser for direction.</div>
+      <div class="word-insight">💡 How many decisions have you made without sha'al? The cost of not asking God is always greater than the cost of pausing to ask. Sha'al before you sign, before you commit, before you decide.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">לָחַם</div>
+      <div class="word-transliteration">Lacham</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Fight / Battle / Wage war"</strong> — The text says the Lord lacham — fought — for Israel. This is God as warrior. The same root is related to the word for bread — lechem — suggesting that fighting and providing are inseparably linked in God's character.</div>
+      <div class="word-insight">💡 The God who fights for you is the same God who feeds you. Lacham and lechem — warrior and provider — same root, same God. He is both your battle and your bread.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>For You:</strong> Practice sha'al today — ask God before you move. Trust that He will lacham — fight — on your behalf. And know that even the sun obeys His voice. Your situation is not beyond His damam.
+    </div>
+  </div>
+
+  <div class="word-study-block">
+    <div class="word-study-badge">📖 Hebrew Word Study — Week 6</div>
+    <div class="word-study-title">The Language of Prayer & Warfare — Joshua 10</div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">שָׁאַל</div><div class="word-transliteration">Sha'al</div><div class="word-pronunciation">shaw-AL</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H7592</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To ask, to inquire, to request, to demand. This word is the root of the name Saul (Sha'ul) — "the asked-for one." It implies leaning toward a greater authority for direction. Israel's failure in Joshua 9 was not sha'al-ing — not asking God before making the Gibeonite treaty.</div>
+      <div class="word-root"><strong>Root family:</strong> שְׁאוֹל (Sheol, H7585) — the realm of the dead shares this root — the place of ultimate inquiry, where all questions are finally answered. Sha'al in life prevents Sheol-level regret.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H7592)</div>
+        <div class="cross-ref-item"><em>1 Kings 3:5</em> — God told Solomon "sha'al (ask) what I shall give you." Solomon sha'al'd wisdom. What would you ask for?</div>
+        <div class="cross-ref-item"><em>Psalm 2:8</em> — "Sha'al of Me and I will give the nations as your inheritance."</div>
+        <div class="cross-ref-item"><em>Matthew 7:7</em> — "Ask (aiteo — Greek sha'al) and it will be given to you." Same principle, New Covenant.</div>
+      </div>
+      <div class="word-insight">💡 The costliest decisions of your life are the ones made without sha'al. The Gibeonite treaty looked logical — old bread, worn sandals, a reasonable story. But Israel didn't ask. What decision are you about to make without asking?</div>
+    </div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">לָחַם</div><div class="word-transliteration">Lacham</div><div class="word-pronunciation">law-KHAM</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H3898</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To fight, to do battle, to wage war. But fascinatingly, this root is nearly identical to לֶחֶם (lechem, H3899) — "bread, food." The warrior and the provider share the same root. The God who fights for you is the same God who feeds you.</div>
+      <div class="word-root"><strong>Root family:</strong> לֶחֶם (lechem, H3899) — "bread." Bethlehem means "House of Bread" (Beit Lechem). Jesus — born in the House of Bread, called the Bread of Life — is the ultimate lacham-lechem: Warrior-Provider.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H3898)</div>
+        <div class="cross-ref-item"><em>Exodus 14:14</em> — "The Lord will lacham (fight) for you; you need only be still."</div>
+        <div class="cross-ref-item"><em>Nehemiah 4:20</em> — "Our God will lacham for us" — rebuilding the wall against opposition.</div>
+        <div class="cross-ref-item"><em>Isaiah 49:25</em> — "I will lacham those who lacham you, and I will save your children."</div>
+      </div>
+      <div class="word-insight">💡 The God who fought for Israel at Jericho, at Ai, and in Joshua 10 is the same God who provided manna in the wilderness. Lacham and lechem — fight and bread — same God, same root, same faithfulness. He will fight AND feed you.</div>
+    </div>
+    <div class="word-application">
+      <strong>BLB Study Action:</strong> Look up H3898 (lacham) and H3899 (lechem) side by side in BLB. Read their lexicon entries and notice the shared root. Then find Isaiah 49:25 in the interlinear and see God's lacham promise over your children specifically.
+    </div>
+    <div class="blb-note">📱 Blue Letter Bible: Joshua 10:14 → "fought" → H3898 → Lexicon + Root Study</div>
+  </div>
+
+  <div class="sub-head">Key Scripture</div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 9:14 · The Mistake</div>
+    <div class="scripture-text">
+      "The Israelites sampled their provisions <span class="hl-blush">but did not inquire of the Lord.</span> Then Joshua made a treaty of peace with them to let them live, and the leaders of the assembly ratified it by oath."
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.14 Key</div>
+      <div class="legend-item"><span class="legend-swatch blush"></span> Blush = the critical failure — acting without seeking God</div>
+    </div>
+  </div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 10:12–14 · The Sun Stands Still</div>
+    <div class="scripture-text">
+      "On the day the Lord gave the Amorites over to Israel, Joshua said to the Lord in the presence of Israel: <span class="hl-purple">'Sun, stand still over Gibeon, and you, moon, over the Valley of Aijalon.'</span> So <span class="hl-gold">the sun stood still, and the moon stopped</span>, till the nation avenged itself on its enemies... <span class="hl-gold">There has never been a day like it before or since, a day when the Lord listened to a human being. Surely the Lord was fighting for Israel!</span>"
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.12–14 Key</div>
+      <div class="legend-item"><span class="legend-swatch purple"></span> Purple = Joshua's audacious, bold prayer</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God's miraculous answer beyond all expectation</div>
+    </div>
+  </div>
+
+  <div class="commentary-card blush-card">
+    <div class="card-icon">📜</div>
+    <div class="card-title">The Treaty Made Without God</div>
+    <div class="card-body">The Gibeonites deceived Israel with old bread and worn sandals. And Israel — fresh off miracles — made a decision by sight, not by prayer. <em>They sampled the evidence but didn't seek the Lord.</em> How often do we do the same? Make decisions based on what looks obvious, without actually asking? <strong>Pressure is not permission to skip seeking God.</strong></div>
+    <div class="card-ref">Joshua 9:3–15</div>
+  </div>
+
+  <div class="commentary-card gold-card">
+    <div class="card-icon">☀️</div>
+    <div class="card-title">Your Prayers Are Not Too Bold</div>
+    <div class="card-body">Joshua asked God to stop the sun. <em>The sun.</em> And God did it. Scripture says there has never been a day like it — "a day when the Lord listened to a human being." That phrase implies wonder. God was moved by a bold, specific, impossible prayer. <strong>Yours can be too.</strong></div>
+    <div class="card-ref">Joshua 10:14</div>
+  </div>
+
+  <div class="sub-head">Life Application</div>
+  <div class="life-app">
+    <div class="life-app-title">✦ God Fights — But Do You Consult?</div>
+    <ul>
+      <li><strong>The Woman Who Rushes:</strong> Israel's mistake was moving without asking. How often do we make decisions under pressure — a job offer, a relationship, a financial choice — without truly pausing to seek God?</li>
+      <li>The Sun Standing Still moment: Has God ever stopped time for you — given you what was impossible? Hold that. Return to it when doubt creeps in.</li>
+      <li>God "listened to a human being" — your prayers are not too bold. Joshua's prayer in battle was audacious. Yours can be too.</li>
+      <li><em>God is fighting multiple fronts simultaneously on your behalf.</em></li>
+    </ul>
+  </div>
+
+  <div class="sub-head">Reflection Questions</div>
+  <div class="reflection">
+    <div class="reflection-title">💜 Go Deeper</div>
+    <ol>
+      <li>What decisions have you made under pressure without consulting God — and what was the result?</li>
+      <li>What is the boldest prayer you've ever prayed? What happened?</li>
+      <li>What battle are you currently in that feels too big — and what would it look like to say "God, You fight this one"?</li>
+      <li>Where do you need the sun to stand still right now — more time, more provision, more clarity?</li>
+    </ol>
+  </div>
+
+  <div class="sub-head">Closing Prayer</div>
+  <div class="prayer-box">
+    <div class="prayer-title">🙏 Pray This</div>
+    <p>Lord, You made the sun stand still. You fight battles I can't see. I bring You the battles I'm in right now — the ones exhausting me, the ones I've been managing in my own strength. Fight for me. And slow me down enough to actually ask You before I make the next big move. I want to consult You first. Amen.</p>
+  </div>
+</div>
+</div>
+
+<!-- ══════════ WEEK 7 ══════════ -->
+<div id="week7" class="section-anchor">
+<div class="week-block">
+  <span class="week-badge">Week 7</span>
+  <div class="week-title">Caleb's Secret: <em>Give Me This Mountain</em></div>
+  <div class="week-chapters">Joshua 13–15 · Caleb's Inheritance</div>
+  <div class="week-theme">"Age is not a disqualifier. Neither is the mountain."</div>
+
+  <p class="week-body">Caleb was <strong>85 years old</strong> when he walked up to Joshua and said: <em>"Give me this mountain."</em> The same mountain with giants on it. The one he'd scouted 45 years earlier as a young man. He had waited. He had been faithful. And as an older man, <strong>he wanted his hardest assignment.</strong> His secret? "I followed the Lord my God wholeheartedly." Not perfectly. Wholeheartedly.</p>
+
+
+    <div class="word-entry">
+      <div class="word-original">כָּלֵב</div>
+      <div class="word-transliteration">Kalev</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Caleb"</strong> — His name literally means <em>dog</em> — and in the ancient world, a faithful dog was the most loyal creature known. Caleb's name meant loyal, devoted, wholehearted. He lived up to his name for 85 years.</div>
+      <div class="word-insight">💡 You are not defined by what others call you — you are defined by who you choose to be. Caleb chose to live into the best meaning of his name. What name is God calling you to live into?</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">מָלֵא</div>
+      <div class="word-transliteration">Male</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Wholeheartedly / To fill completely"</strong> — When Caleb said he followed God "wholeheartedly," the Hebrew is male — to fill completely, to be full, to lack nothing. It's the same word used when a cup is filled to the brim with no empty space.</div>
+      <div class="word-insight">💡 Male devotion leaves no room for divided loyalty. Caleb's faith was not half-full — it was filled to the brim. That fullness sustained him for 85 years. What needs to be filled to the brim in you?</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">הַר</div>
+      <div class="word-transliteration">Har</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Mountain / Hill country"</strong> — Caleb asked for the har — the mountain. In Hebrew thought, mountains were places of divine encounter, difficulty, and conquest. They were not comfortable — they were significant. Caleb didn't ask for the valley.</div>
+      <div class="word-insight">💡 What is your har? The hard assignment, the significant calling, the thing that requires all of you? At 85, Caleb still chose the mountain. Age is no excuse to choose the valley.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>For You:</strong> Be male — full, wholehearted, no divided loyalty. Ask for the har — don't settle for the valley when God has a mountain with your name on it. Like Kalev — be faithful. All the way to the end.
+    </div>
+  </div>
+
+  <div class="word-study-block">
+    <div class="word-study-badge">📖 Hebrew Word Study — Week 7</div>
+    <div class="word-study-title">The Language of Wholehearted Faith — Joshua 14</div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">מָלֵא</div><div class="word-transliteration">Male</div><div class="word-pronunciation">maw-LAY</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H4390</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To fill, to be full, to fill completely to the brim — leaving no empty space. When Caleb said he followed God "wholeheartedly," the literal Hebrew is "I male'd after the Lord my God." His devotion left no room for anything else.</div>
+      <div class="word-root"><strong>Root family:</strong> מִלּוּאִים (milluim, H4394) — "filling, consecration." Used for the ordination of priests — the act of filling their hands with the sacrificial offerings. To be fully consecrated is to have male hands — full, holding nothing back.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H4390)</div>
+        <div class="cross-ref-item"><em>Numbers 14:24</em> — God says Caleb "has a different spirit and has male'd after Me" — the original commendation.</div>
+        <div class="cross-ref-item"><em>Psalm 72:19</em> — "Let the whole earth be male'd with His glory." Same word for God filling the earth with Himself.</div>
+        <div class="cross-ref-item"><em>Ephesians 5:18</em> — "Be filled (Greek: pleroo — same concept) with the Spirit." NT male — be full of God.</div>
+      </div>
+      <div class="word-insight">💡 Male devotion is what sustained Caleb for 85 years. He didn't just follow God when it was convenient — he filled every decade, every wilderness year, every waiting season with wholehearted pursuit. That is what longevity of faith looks like.</div>
+    </div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">יָרַשׁ</div><div class="word-transliteration">Yarash</div><div class="word-pronunciation">yaw-RASH</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H3423</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To possess, to inherit, to drive out, to dispossess, to take as a possession. This is the action word of the entire book of Joshua. The land was not given passively — it had to be yarash'd. Inherited AND fought for simultaneously.</div>
+      <div class="word-root"><strong>Root family:</strong> יְרֻשָּׁה (yerushah, H3424) — "possession, inheritance." And מוֹרָשָׁה (morashah, H4181) — "a possession, heritage." Your calling is both a promise AND something you must step into and possess.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H3423)</div>
+        <div class="cross-ref-item"><em>Numbers 13:30</em> — Caleb said "we should yarash it" when the 10 spies said impossible. Same Caleb, 45 years later, still yarash-ing.</div>
+        <div class="cross-ref-item"><em>Isaiah 54:3</em> — "Your descendants will yarash nations." Your inheritance extends to your children.</div>
+        <div class="cross-ref-item"><em>Matthew 5:5</em> — "Blessed are the meek, for they shall inherit (Greek: kleronomeo — same concept) the earth."</div>
+      </div>
+      <div class="word-insight">💡 Caleb said "give me this mountain" — but the word behind "possess it" is yarash. He knew the giving was from God but the possessing required him. God gives the promise. You yarash it. Both are true simultaneously.</div>
+    </div>
+    <div class="word-application">
+      <strong>BLB Study Action:</strong> Search Numbers 14:24 in BLB — this is where God first commends Caleb. Read the interlinear word by word. Then trace Caleb from Numbers 13 all the way to Joshua 14–15 and watch what 45 years of male faithfulness produces.
+    </div>
+    <div class="blb-note">📱 Blue Letter Bible: Joshua 14:8 → "followed" → H4390 → Full Lexicon + Numbers 14:24</div>
+  </div>
+
+  <div class="sub-head">Key Scripture</div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 14:10–12 · Caleb's Declaration</div>
+    <div class="scripture-text">
+      "Now then, just as <span class="hl-gold">the Lord promised</span>, he has kept me alive for forty-five years since the time he said this to Moses, while Israel moved about in the wilderness. <span class="hl-purple">So here I am today, eighty-five years old! I am still as strong today as the day Moses sent me out</span>; I'm just as vigorous to go out to battle now as I was then. <span class="hl-teal">Now give me this hill country that the Lord promised me that day.</span> <span class="hl-blush">You yourself heard then that the Anakites were there and their cities were large and fortified</span>, but, <span class="hl-purple">the Lord helping me, I will drive them out just as he said.</span>"
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.10–12 Key</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God's faithfulness over 45 years of waiting</div>
+      <div class="legend-item"><span class="legend-swatch purple"></span> Purple = Caleb's bold declaration of strength and faith</div>
+      <div class="legend-item"><span class="legend-swatch teal"></span> Teal = the ask — the active claim of the promise</div>
+      <div class="legend-item"><span class="legend-swatch blush"></span> Blush = the obstacle acknowledged but not feared</div>
+    </div>
+  </div>
+
+  <div class="commentary-card purple-card">
+    <div class="card-icon">⛰️</div>
+    <div class="card-title">He Acknowledged the Giants and Asked Anyway</div>
+    <div class="card-body">Caleb didn't pretend the obstacles weren't there — <em>"you yourself heard the Anakites were there."</em> He saw the giants. He named them. And then he said "give me that mountain anyway." <strong>Faith is not the absence of knowing the obstacle. It's asking despite it.</strong></div>
+    <div class="card-ref">Joshua 14:12</div>
+  </div>
+
+  <div class="commentary-card gold-card">
+    <div class="card-icon">🔥</div>
+    <div class="card-title">Wholehearted, Not Perfect</div>
+    <div class="card-body">Caleb's testimony was "I followed the Lord my God wholeheartedly" — not "perfectly." There is a profound difference. Perfection is about flawless performance. Wholeheartedness is about direction and devotion. <strong>You can meet the wholehearted standard even on your worst day.</strong></div>
+    <div class="card-ref">Joshua 14:8–9</div>
+  </div>
+
+  <div class="sub-head">Life Application — Especially for the Woman in Transition</div>
+  <div class="life-app">
+    <div class="life-app-title">✦ This One Is For You</div>
+    <ul>
+      <li><strong>Empty Nester:</strong> This is not your wind-down season. This might be your Caleb moment. What mountain have you been looking at for years, thinking "someday"?</li>
+      <li><strong>Perimenopausal / Menopausal Woman:</strong> Your body is changing. But Caleb's body changed too — and he still said "give me the hardest thing." Your best assignment may still be ahead.</li>
+      <li><strong>The Woman Approaching 40, 50, 60+:</strong> The world says you're declining. God says you might be just getting started.</li>
+      <li>Wholehearted, not perfect. <strong>That is the standard. You can meet it.</strong></li>
+    </ul>
+  </div>
+
+  <div class="sub-head">Reflection Questions</div>
+  <div class="reflection">
+    <div class="reflection-title">💜 Go Deeper</div>
+    <ol>
+      <li>What is your "give me this mountain" — the dream, the calling, the territory you've been too afraid or too tired to claim?</li>
+      <li>Caleb waited 45 years for his promise. How are you doing with wholehearted faithfulness in the waiting?</li>
+      <li>What would you attempt for God if age, hormones, or others' expectations were removed from the equation?</li>
+      <li>What is the difference between pursuing God <em>wholeheartedly</em> vs. <em>perfectly</em>? How does that distinction free you today?</li>
+    </ol>
+  </div>
+
+  <div class="sub-head">Closing Prayer</div>
+  <div class="prayer-box">
+    <div class="prayer-title">🙏 Pray This</div>
+    <p>God, I want to be a Caleb. I don't want to arrive at the end of my life never having asked for the mountain. Whatever season I'm in — the emptying nest, the shifting body, the next decade — I am not done. Give me the mountain You've been preparing me for. I will follow You wholeheartedly. Not perfectly. Wholeheartedly. That's my yes. Amen.</p>
+  </div>
+</div>
+</div>
+
+<!-- ══════════ WEEK 8 ══════════ -->
+<div id="week8" class="section-anchor">
+<div class="week-block">
+  <span class="week-badge">Week 8</span>
+  <div class="week-title">Choose This Day: <em>Your Covenant Moment</em></div>
+  <div class="week-chapters">Joshua 22–24 · Legacy & Renewal</div>
+  <div class="week-theme">"Every woman's life comes down to one defining declaration."</div>
+
+  <p class="week-body">The book of Joshua ends not with another battle — but with a choice. Joshua gathers the entire nation, lays out the faithfulness of God from beginning to end, and says: I've given you all the evidence. Now you decide. And then he makes his own declaration — not for the nation, but for his household. One sentence. For all time.</p>
+
+
+    <div class="word-entry">
+      <div class="word-original">בָּחַר</div>
+      <div class="word-transliteration">Bachar</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Choose / Select / Elect"</strong> — "Choose for yourselves this day" uses bachar — a deliberate, intentional selection. This is not accidental. It is not passive. It implies examining options and making a decided, committed choice.</div>
+      <div class="word-insight">💡 Bachar is what separates a life of intention from a life of drift. Every day you bachar — you choose — whether you realize it or not. Joshua made it conscious and public. So should you.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">עָבַד</div>
+      <div class="word-transliteration">Avad</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Serve / Work / Worship"</strong> — "We will serve the Lord" uses avad — the same word for both serve and worship. In Hebrew these are inseparable. Your service IS your worship. How you show up for your children, your students, your clients — that is avad.</div>
+      <div class="word-insight">💡 You don't have to be in a church building to avad. Your kitchen, your classroom, your real estate office — all of it can be worship when offered to God.</div>
+    </div>
+
+    <div class="word-entry">
+      <div class="word-original">בְּרִית</div>
+      <div class="word-transliteration">Berit</div>
+      <div class="word-language">Hebrew</div>
+      <div class="word-definition"><strong>"Covenant"</strong> — Joshua's declaration was a berit — a solemn, binding covenant. In ancient times, covenants were cut — animals were split and the parties walked between them, saying "may this happen to me if I break this covenant." It was permanent and costly.</div>
+      <div class="word-insight">💡 "As for me and my household" is berit language. It's not a preference or a goal — it's a cut covenant. When you say it, mean it with that kind of weight.</div>
+    </div>
+
+    <div class="word-application">
+      <strong>For You:</strong> Today you bachar — you choose. You avad — you serve and worship. You speak berit — covenant words over your household. These are not casual statements. They are the most powerful words you will ever speak. Speak them.
+    </div>
+  </div>
+
+  <div class="word-study-block">
+    <div class="word-study-badge">📖 Hebrew Word Study — Week 8</div>
+    <div class="word-study-title">The Language of Covenant & Legacy — Joshua 24</div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">בְּרִית</div><div class="word-transliteration">Berit</div><div class="word-pronunciation">beh-REET</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H1285</span><span class="word-language-badge">Hebrew · Noun</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> Covenant, treaty, binding agreement. In ancient Near Eastern culture, covenants were the most serious of all agreements — sealed with blood, sworn by the life of the parties. The root may come from "cutting" — covenants were literally cut. Animals were divided and parties walked between them saying: "If I break this, may I be like these animals."</div>
+      <div class="word-root"><strong>Root family:</strong> Connected to בָּרָא (bara, H1254) — to create. When God makes a covenant, He is creating something new — a new reality, a new relationship, a new future. "As for me and my household" is creation language.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H1285)</div>
+        <div class="cross-ref-item"><em>Genesis 15:18</em> — God "cut a berit" with Abraham — while Abraham slept. God walked the covenant alone. It was unconditional.</div>
+        <div class="cross-ref-item"><em>Jeremiah 31:31–33</em> — "I will make a new berit with the house of Israel... I will put my law in their minds."</div>
+        <div class="cross-ref-item"><em>Luke 22:20</em> — "This cup is the new berit in My blood" — Jesus sealed the new covenant with His own blood.</div>
+      </div>
+      <div class="word-insight">💡 When Joshua said "as for me and my household" he was using berit language — cut-covenant language. This was not a preference statement. It was a declaration that cost something. Your "as for me" declaration should have the same weight.</div>
+    </div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">עָבַד</div><div class="word-transliteration">Avad</div><div class="word-pronunciation">aw-VAD</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H5647</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To serve, to work, to labor — but also to worship. In Hebrew these are the same word. There is no separation between work and worship. How you serve your family IS worship. How you serve your students IS worship. How you serve your clients IS worship — when done unto God.</div>
+      <div class="word-root"><strong>Root family:</strong> עֶבֶד (eved, H5650) — "servant, slave." And עֲבוֹדָה (avodah, H5656) — "service, labor, worship." The tabernacle "service" uses avodah — the same word for a day of hard work. Sacred and secular are the same in Hebrew.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H5647)</div>
+        <div class="cross-ref-item"><em>Exodus 3:12</em> — "You will avad (worship/serve) God on this mountain" — Moses' mission was a worship assignment.</div>
+        <div class="cross-ref-item"><em>Deuteronomy 6:13</em> — "Fear the Lord your God, avad Him only." Jesus quotes this to Satan: "Worship God only."</div>
+        <div class="cross-ref-item"><em>Colossians 3:23</em> — "Whatever you do, work (Greek: ergazomai) as unto the Lord" — NT avad principle.</div>
+      </div>
+      <div class="word-insight">💡 Your kitchen is a sanctuary. Your classroom is an altar. Your real estate transactions are acts of avad — when offered to God. The Hebrew worldview has no secular space. Everything you do with intention toward God is worship. Live that way.</div>
+    </div>
+    <div class="word-entry">
+      <div class="word-header">
+        <div><div class="word-original">בָּחַר</div><div class="word-transliteration">Bachar</div><div class="word-pronunciation">baw-KHAR</div></div>
+        <div class="word-meta"><span class="strongs-number">Strong's H977</span><span class="word-language-badge">Hebrew · Verb</span></div>
+      </div>
+      <div class="word-definition"><strong>Primary meaning:</strong> To choose, to select, to elect — with the implication of careful examination before deciding. God uses bachar of His election of Israel, of David, of the priesthood. Joshua uses it of each person's choice of whom to serve. The same word God uses of His choice of you.</div>
+      <div class="word-root"><strong>Root family:</strong> בָּחוּר (bachur, H970) — "young man, chosen one." The best and strongest were called the bacharim — the chosen ones. When God bachar's you, He is saying you are His best choice.</div>
+      <div class="cross-refs">
+        <div class="cross-refs-title">🔗 Cross-References (H977)</div>
+        <div class="cross-ref-item"><em>Deuteronomy 7:6</em> — "The Lord your God has bachar'd you to be His treasured possession."</div>
+        <div class="cross-ref-item"><em>Isaiah 41:9</em> — "I have bachar'd you and have not rejected you." God's choice of you is permanent.</div>
+        <div class="cross-ref-item"><em>John 15:16</em> — "You did not choose Me, but I chose (Greek: eklegomai — same concept) you."</div>
+      </div>
+      <div class="word-insight">💡 Before Joshua called Israel to bachar — to choose — God had already bachar'd them. Your choice of God is always a response to His choice of you first. You love because He first loved. You choose because He first chose. Rest in that today.</div>
+    </div>
+    <div class="word-application">
+      <strong>BLB Study Action:</strong> Look up H1285 (berit) and read the full lexicon entry — especially the section on Ancient Near Eastern covenant customs. Then find Genesis 15 in the interlinear and read God cutting the covenant with Abraham while he sleeps. That is grace. That is your berit too.
+    </div>
+    <div class="blb-note">📱 Blue Letter Bible: Joshua 24:15 → "serve" → H5647 + "choose" → H977 → Full Concordance</div>
+  </div>
+
+  <div class="sub-head">Key Scripture</div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 24:14–15 · The Declaration</div>
+    <div class="scripture-text">
+      "<span class="hl-gold">'Now fear the Lord and serve him with all faithfulness.'</span> ... 'But if serving the Lord seems undesirable to you, then <span class="hl-blush">choose for yourselves this day whom you will serve</span>, whether the gods your ancestors served beyond the Euphrates, or the gods of the Amorites, in whose land you are living. <span class="hl-purple">But as for me and my household, we will serve the Lord.</span>'"
+    </div>
+    <div class="legend" style="margin-top:14px;">
+      <div class="legend-title">V.14–15 Key</div>
+      <div class="legend-item"><span class="legend-swatch gold"></span> Gold = God's call to faithfulness</div>
+      <div class="legend-item"><span class="legend-swatch blush"></span> Blush = the alternative — what is being rejected</div>
+      <div class="legend-item"><span class="legend-swatch purple"></span> Purple = Joshua's bold, personal covenant declaration</div>
+    </div>
+  </div>
+
+  <div class="scripture-block">
+    <div class="scripture-ref">Joshua 24:16, 24 · The People's Response</div>
+    <div class="scripture-text">
+      "Then the people answered, <span class="hl-teal">'Far be it from us to forsake the Lord to serve other gods!'</span>... And the people said to Joshua, <span class="hl-teal">'We will serve the Lord our God and obey him.'</span>"
+    </div>
+  </div>
+
+  <div class="commentary-card purple-card">
+    <div class="card-icon">✍️</div>
+    <div class="card-title">"As For Me" Is a Declaration, Not a Feeling</div>
+    <div class="card-body">Joshua didn't say "I hope we serve the Lord." He didn't say "I'll try." He made a public declaration — recorded, witnessed, permanent. <em>Declarations are different from intentions.</em> An intention waits for the right moment. <strong>A declaration creates one.</strong></div>
+    <div class="card-ref">Joshua 24:15</div>
+  </div>
+
+  <div class="commentary-card teal-card">
+    <div class="card-icon">🌿</div>
+    <div class="card-title">Your Final Challenge</div>
+    <div class="card-body">Write your own "As for me" declaration. Not what you hope vaguely — but a bold, specific statement about how you will live, love, and serve in this next season. <strong>Put it somewhere you'll see it every day. Read it aloud. Declarations are powerful when spoken.</strong></div>
+  </div>
+
+  <div class="sub-head">Life Application — Your Legacy Declaration</div>
+  <div class="life-app">
+    <div class="life-app-title">✦ What Legacy Are You Building?</div>
+    <ul>
+      <li><strong>Homeschool Mom:</strong> You are shaping souls every day — grumpy, tired, doubting. That is legacy work. You are writing your household's story.</li>
+      <li><strong>Empty Nester:</strong> Your children are watching. What declaration will echo in their memories of you — and in their own adult choices?</li>
+      <li><strong>Woman in the Workplace:</strong> Your "household" is broader than four walls. Your workplace, your sphere of influence — how will you serve the Lord there?</li>
+      <li><strong>Woman in Transition:</strong> It is never too late to say "as for me." Never.</li>
+    </ul>
+  </div>
+
+  <div class="sub-head">Reflection Questions</div>
+  <div class="reflection">
+    <div class="reflection-title">💜 Go Deeper</div>
+    <ol>
+      <li>What does "as for me and my household" mean in your specific life right now?</li>
+      <li>Looking back through this entire study — what has been your biggest "Jordan River" moment from Joshua?</li>
+      <li>What is one thing you will commit to doing differently because of this study?</li>
+      <li>Write your declaration. Read it aloud. <em>Declarations are powerful when spoken.</em></li>
+    </ol>
+  </div>
+
+  <div class="sub-head">Closing Prayer</div>
+  <div class="prayer-box">
+    <div class="prayer-title">🙏 Pray This</div>
+    <p>Lord, I stand at the end of this study and I make my declaration. I choose You — not because my life is perfect or my faith is flawless, but because You have been faithful. In every season You have shown up. As for me — and for the people and places You've entrusted to me — we will serve You. Write that on my heart. Let it show in my life. For the rest of my days. Amen.</p>
+  </div>
+</div>
+</div>
+
+<!-- ══════════ THEMES ══════════ -->
+<div id="themes" class="section-anchor">
+  <div class="section-eyebrow"><span class="icon">🔑</span> Key Themes</div>
+  <h2 class="section-title">Threads That Run <em>Through Everything</em></h2>
+
+  <div class="theme-card"><strong>🔑 Courage Is a Command, Not a Feeling</strong><p>God didn't tell Joshua to <em>feel</em> courageous — He commanded it. Courage is the decision to move forward before the feeling catches up.</p></div>
+  <div class="theme-card"><strong>🔑 God Goes Before You — Always</strong><p>In every chapter, God acts first. He promises the land before they take it. He parts the water before they cross. He is always ahead of you.</p></div>
+  <div class="theme-card"><strong>🔑 Obedience Unlocks the Miracle</strong><p>Feet in the water first. March around the city. The miraculous is often on the other side of the seemingly unreasonable act of obedience.</p></div>
+  <div class="theme-card"><strong>🔑 Failure Is Not Final</strong><p>Israel stumbled at Ai. They signed a bad treaty. And God restored them every time. His mercies are new every morning — even after you've blown it.</p></div>
+  <div class="theme-card"><strong>🔑 Your Calling Has No Expiration Date</strong><p>Caleb at 85. Rahab the outsider. Joshua the grief-stricken successor. God's assignments come in every season.</p></div>
+  <div class="theme-card"><strong>🔑 Legacy Is Built One Brave Day at a Time</strong><p>"As for me and my household" was the sum of a life well-lived. Every small act of faithfulness today is legacy in the making.</p></div>
+
+  <div class="prayer-box" style="margin-top:40px;">
+    <div class="prayer-title">✦ A Final Word</div>
+    <p>Whatever season you're in — this is your Jordan River. God hasn't brought you this far to abandon you. He has gone before you. He is with you. And He is calling you by name — strong, courageous, beloved, enough. "Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go." — Joshua 1:9</p>
+  </div>
+
+  <p style="text-align:center; margin-top:30px; font-size:13px; color:#999999 !important; font-style:italic;">Be Strong & Courageous · A Women's Bible Study on Joshua · For every season, every stage, every woman.</p>
+</div>
+
+</div><!-- /wrapper -->
+
+<script>
+function goTo(id) {
+  var el = document.getElementById(id);
+  if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  document.querySelectorAll('.nav-item').forEach(function(n) { n.classList.remove('active'); });
+  if (event && event.target) event.target.classList.add('active');
+}
+window.addEventListener('scroll', function() {
+  var current = '';
+  document.querySelectorAll('.section-anchor').forEach(function(s) {
+    if (window.scrollY >= s.offsetTop - 100) current = s.id;
+  });
+  document.querySelectorAll('.nav-item').forEach(function(n) {
+    var oc = n.getAttribute('onclick') || '';
+    n.classList.toggle('active', current && oc.indexOf("'" + current + "'") !== -1);
+  });
+});
+</script>
+
+</body>
+</html>
